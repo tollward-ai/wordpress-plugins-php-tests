@@ -13,12 +13,6 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
-     "line": 22
-    },
-    {
-     "kind": "Deprecated",
      "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $package as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
      "line": 22
@@ -31,13 +25,19 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $binaryInstaller as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $filesystem as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/composer/installers/src/Composer/Installers/Installer.php",
      "line": 136
     },
     {
      "kind": "Deprecated",
-     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $filesystem as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $binaryInstaller as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/composer/installers/src/Composer/Installers/Installer.php",
      "line": 136
     },
@@ -68,12 +68,6 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
-     "line": 22
-    },
-    {
-     "kind": "Deprecated",
      "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $package as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
      "line": 22
@@ -81,6 +75,12 @@
     {
      "kind": "Deprecated",
      "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $io as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
      "line": 22
     },
@@ -123,12 +123,6 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
-     "line": 22
-    },
-    {
-     "kind": "Deprecated",
      "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $package as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
      "line": 22
@@ -136,6 +130,12 @@
     {
      "kind": "Deprecated",
      "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $io as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
      "line": 22
     },

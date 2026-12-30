@@ -43,13 +43,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "third-party/firebase/php-jwt/src/JWT.php",
      "line": 168
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "third-party/firebase/php-jwt/src/JWT.php",
      "line": 168
     }
@@ -92,13 +92,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "third-party/firebase/php-jwt/src/JWT.php",
      "line": 168
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "third-party/firebase/php-jwt/src/JWT.php",
      "line": 168
     }
@@ -141,13 +141,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "third-party/firebase/php-jwt/src/JWT.php",
      "line": 168
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "third-party/firebase/php-jwt/src/JWT.php",
      "line": 168
     },

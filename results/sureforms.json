@@ -1278,7 +1278,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
      "line": 39
     },
@@ -1290,25 +1290,25 @@
     },
     {
      "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
      "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
      "line": 39
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
-     "line": 39
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
      "line": 30
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
      "line": 30
     },
@@ -1320,13 +1320,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
      "line": 34
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
      "line": 34
     },
@@ -1482,13 +1482,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
      "line": 26
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
      "line": 26
     },
@@ -2251,7 +2251,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
      "line": 39
     },
@@ -2263,25 +2263,25 @@
     },
     {
      "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
      "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
      "line": 39
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
-     "line": 39
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
      "line": 30
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
      "line": 30
     },
@@ -2293,13 +2293,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
      "line": 34
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
      "line": 34
     },
@@ -2455,13 +2455,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
      "line": 26
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
      "line": 26
     },
@@ -3292,7 +3292,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
      "line": 39
     },
@@ -3304,25 +3304,25 @@
     },
     {
      "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
      "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
      "line": 39
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
-     "line": 39
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
      "line": 30
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
      "line": 30
     },
@@ -3334,13 +3334,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
      "line": 34
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
      "line": 34
     },
@@ -3496,13 +3496,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
      "line": 26
     },
     {
      "kind": "Deprecated",
-     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
      "line": 26
     },

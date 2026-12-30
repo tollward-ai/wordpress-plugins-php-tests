@@ -41,6 +41,11 @@ def parse(log,content):
         m=KIND.search(entry)
         if m: out.append((m.group(1),clean(m.group(2),content).strip()[:400],clean(m.group(3) or '',content).lstrip('/'),int(m.group(4) or 0)))
     return out
+def restore():
+    """Some security and cache plugins change wp-config.php or .htaccess, which all tests share."""
+    if open(CORE+'/wp-config.php','rb').read()!=open(ROOT+'/bin/wp-config.php','rb').read(): shutil.copy(ROOT+'/bin/wp-config.php',CORE)
+    for f in ('.htaccess','.htaccess.bk'):
+        if os.path.exists(CORE+'/'+f): os.remove(CORE+'/'+f)
 def newdb(name): 
     q=f'DROP DATABASE IF EXISTS `{name}`; CREATE DATABASE `{name}`;'+''.join(f'CREATE TABLE `{name}`.`{t}` LIKE `wpt_template`.`{t}`; INSERT INTO `{name}`.`{t}` SELECT * FROM `wpt_template`.`{t}`;' for t in TABLES); sql(q)
 TABLES=[]; LOW=0x00004000   # below normal priority, so the PC stays usable
@@ -101,7 +106,7 @@ def test(p,base,deps=()):
             if not fetch(s): raise RuntimeError('download failed: '+s)
         with ThreadPoolExecutor(3) as ex: res['php']=dict(zip(VERS,ex.map(version,VERS)))
     except Exception as e: res['error']=f'{type(e).__name__}: {e}'[:300]
-    shutil.rmtree(work,ignore_errors=True); return res
+    shutil.rmtree(work,ignore_errors=True); restore(); return res
 def start_db():
     d=ROOT+'/db'
     if not os.path.exists(d+'/mysql'): os.makedirs(d,exist_ok=True); subprocess.run([MB+'mariadb-install-db.exe','--datadir='+d],check=True,capture_output=True)
@@ -117,6 +122,7 @@ def setup():
         assert hashlib.sha1(open(z,'rb').read()).hexdigest()==open(z+'.sha1').read().strip(),'checksum'; print('WordPress 7.2, checksum ok')
         with zipfile.ZipFile(z) as f: f.extractall(ROOT+'/x'); shutil.move(ROOT+'/x/wordpress',CORE); shutil.rmtree(ROOT+'/x')
     for f in ('wp-config.php','wpt-install.php','wpt-plugin.php'): shutil.copy(ROOT+'/bin/'+f,CORE)
+    restore()
     if 'wpt_template' not in sql('show databases'):
         sql('create database wpt_template'); c=TMP+'/inst'; os.makedirs(c+'/plugins',exist_ok=True); shutil.copytree(CORE+'/wp-content/themes',c+'/themes',dirs_exist_ok=True)
         print(request(VERS[0],'/wpt-install.php','','wpt_template',c,TMP+'/inst.log',False)['body'][-200:]); print(parse(TMP+'/inst.log',c)[:3])

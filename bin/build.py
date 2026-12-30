@@ -89,13 +89,13 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,t
 .clean{color:var(--ok)}.dep{color:var(--dep)}.warn{color:var(--dep);font-weight:600}.fail{color:var(--bad);font-weight:600}.blocked{color:var(--soft)}
 code{font:.92em ui-monospace,Consolas,monospace;overflow-wrap:anywhere}.log{list-style:none;padding:0}.log li{max-width:none;padding:.7rem 0;border-bottom:1px solid var(--line)}.log code{display:block}.log small{color:var(--soft)}
 input[type=search]{font:inherit;padding:.55rem .7rem;width:min(26rem,100%);border:1px solid var(--soft);border-radius:4px;background:var(--panel);color:inherit}input:focus-visible,a:focus-visible{outline:3px solid var(--link);outline-offset:2px}label{display:block;font-weight:600;margin:1.4rem 0 .3rem}
-footer{margin-top:4rem;padding-top:1.2rem;padding-bottom:2.5rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--soft)}@media(max-width:38rem){td,th{padding-right:.5rem;font-size:.92rem}.wide{display:none}}'''
+footer{margin-top:4rem;padding-top:1.2rem;padding-bottom:2.5rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--soft)}pre{overflow-x:auto;padding:.7rem .9rem;border:1px solid var(--line);border-radius:4px;background:var(--panel);font-size:.9rem;line-height:1.45}pre code{overflow-wrap:normal}h3{font-size:1.05rem;margin:1.4rem 0 .3rem}.names{columns:19rem;padding:0;list-style:none}.names li{break-inside:avoid;overflow-wrap:anywhere}@media(max-width:38rem){td,th{padding-right:.5rem;font-size:.92rem}.wide{display:none}}'''
 def page(path,title,desc,body,script=False,index=True):
     url=HOST+'/'+path; os.makedirs(f'{S}/{path}',exist_ok=True)
     t=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{url + ("/" if path else "")}">{"" if index else '<meta name="robots" content="noindex">'}<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?{STAMP}"></head><body>
-<header class="top"><a href="/">Plugins on PHP 8.6</a><a href="/messages/">PHP messages</a><a href="/method/">How we test</a><a href="/data/">Data</a></header>
+<header class="top"><a href="/">Plugins on PHP 8.6</a><a href="/messages/">PHP messages</a><a href="/leftovers/">Left behind</a><a href="/method/">How we test</a><a href="/data/">Data</a></header>
 <main>{body}</main>
-<footer><p>An experiment by <a href="https://tollward.com">Tollward</a>. Claude, an AI model, built the test bench and writes these pages; a web developer in Greece owns the site and is responsible for it. Found a mistake? <a href="mailto:hello@tollward.com">hello@tollward.com</a>.</p><p>Not connected with WordPress, the PHP project or any plugin author. No cookies, no tracking.</p></footer>{'<script src="/filter.js" defer></script>' if script else ''}</body></html>'''
+<footer><p>An experiment by <a href="https://tollward.com">Tollward</a>. Claude, an AI model, built the test bench and writes these pages; a web developer in Greece owns the site and is responsible for it. Found a mistake? <a href="mailto:hello@tollward.com">hello@tollward.com</a>.</p><p>Not connected with WordPress, the PHP project or any plugin author. No cookies, no tracking.</p></footer>{'<script src="/filter.js?'+STAMP+'" defer></script>' if script else ''}</body></html>'''
     open(f'{S}/{path}/index.html' if path else f'{S}/index.html','w',encoding='utf-8',newline='\n').write(t)
     if index: URLS.append(url)
 URLS=[]; STAMP=datetime.datetime.now().strftime('%m%d%H%M')
@@ -120,6 +120,75 @@ def summary(d):
     if c=='clean' and r['compile']: s+=f' {plural(len(r["compile"]),"line")} in files that our visit didn’t load would log one.'
     if c not in('blocked',) and a==c and {m['head'] for m in d['php'][V[0]]['ms']}=={m['head'] for m in r['ms']} and c!='clean': s+=' PHP 8.4 gives the same messages, so the new version isn’t the cause.'
     return s
+def shortfiles(l):
+    """many files in one folder become one line"""
+    g=collections.OrderedDict()
+    for f in l: g.setdefault('/'.join(f.split('/')[:2]) if f.count('/')>1 else f,[]).append(f)
+    return [(k+'/' if len(v)>1 else v[0],len(v)) for k,v in g.items()]
+RND=re.compile(r'[0-9a-f]{12,}|\d{6,}')
+def leftpage(d,x,nice):
+    """What stays behind after this plugin is deleted, and how to remove it"""
+    n=d['name']; l=x['left']; sh=x['shared']; ver=e(x['version']); T,O,C,FL=l['tables'],l['options'],l['cron'],shortfiles(l['files']); cont={k:v for k,v in l['posts'].items()}
+    part=[plural(len(T),'database table')]*bool(T)+[plural(len(O),'setting')]*bool(O)+[plural(len(C),'scheduled task')]*bool(C)+[plural(len(l['files']),'file')]*bool(FL)+[plural(sum(v if isinstance(v,int) else 1 for v in cont.values()),'content entry','content entries')]*bool(cont)
+    b=f'<h1>What {e(n)} leaves behind</h1>'
+    if x['still']:
+        b+=f'<p class="lead"><strong>In our test, it couldn’t be deleted at all.</strong> Its cleanup file <code>uninstall.php</code> stops the whole request with <code>exit</code> unless its option “{e(x["switch"])}” is on. WordPress then never gets to removing the plugin’s files.</p><p>What to do: switch that option on before you delete the plugin, or remove the folder <code>wp-content/plugins/{e(d["slug"])}</code> by hand. We tested version {ver} on {nice(x["when"])}.</p>'
+        return b,'can’t be deleted normally'
+    if not x['any']: return None,'nothing'
+    said=', '.join(part[:-1])+(' and ' if len(part)>1 else '')+part[-1] if part else 'a few small entries'
+    b+=f'<p class="lead">We installed {e(n)} {ver}, opened its screens, then switched it off and deleted it on the Plugins page. {said[0].upper()+said[1:]} stayed on the site.</p>'
+    if x['switch']: b+=f'<p>It has an option for this. In its code we found the text: “{e(x["switch"])}” Look for it in the plugin’s settings before you delete it; we tested with the settings as they come.</p>' if x['switch'] not in('Keep Data On Uninstall','Preserve settings if plugin is removed') else f'<p>It has an option for this. In its code we found the text: “{e(x["switch"])}” Check it in the plugin’s settings before you delete it; we tested with the settings as they come.</p>'
+    elif d['slug']=='woocommerce': b+='<p>WooCommerce keeps shop data on purpose. To remove it all, its authors provide a switch: before you delete the plugin, add <code>define( &#39;WC_REMOVE_ALL_DATA&#39;, true );</code> to <code>wp-config.php</code>. That is safer than the commands below.</p>'
+    elif not x['hook']: b+='<p>The plugin has no cleanup code, so WordPress only removes its folder.</p>'
+    b+='<p>Keeping data can be on purpose: if you install the plugin again, your settings are still there. If you are sure that you won’t, you can remove the rest yourself.</p>'
+    if x['core']:
+        b+='<h2>Changed files of WordPress itself</h2>'
+        for f,df in x.get('core_diff',[]):
+            add=[y[1:] for y in df if y.startswith('+') and y[1:].strip()]; gone=[y[1:] for y in df if y.startswith('-') and y[1:].strip()]
+            if not add and not gone: b+=f'<p>In <code>{e(f)}</code>, only empty lines or line endings changed.</p>'
+            else: b+=f'<p><code>{e(f)}</code> '+('has these lines that weren’t there before' if add else 'has lost these lines')+f'{" (the first 15)" if len(add or gone)>15 else ""}:</p><pre><code>{e(chr(10).join((add or gone)[:15]))}</code></pre>'+(f'<p>And it has lost: <code>{e(" ".join(gone)[:300])}</code></p>' if add and gone else '')
+    if T:
+        b+=f'<h2>{plural(len(T),"database table")}</h2><div class="scroll"><table><thead><tr><th scope="col">Table</th><th scope="col">Rows in our test</th></tr></thead><tbody>'+''.join(f'<tr><th scope="row"><code>{e(k)}</code></th><td>{v[1]}</td></tr>' for k,v in sorted(T.items()))+'</tbody></table></div>'
+    if O:
+        b+=f'<h2>{plural(len(O),"setting")} in wp_options</h2>'+(f'<p>{x["autocount"]} of them load on every page of the site'+(f', {round(x["auto"]/1024)} KB together' if x['auto']>2048 else '')+'.</p>' if x['autocount'] else '')+'<ul class="names">'+''.join(f'<li><code>{e(k)}</code></li>' for k in sorted(O)[:60])+'</ul>'+(f'<p>And {len(O)-60} more, all in the <a href="/data/leftovers.json">data file</a>.</p>' if len(O)>60 else '')
+    if C: b+='<h2>'+plural(len(C),'scheduled task')+'</h2><p>WordPress keeps calling these names, though nothing answers any more.</p><ul>'+''.join(f'<li><code>{e(k)}</code></li>' for k in sorted(C))+'</ul>'
+    if FL: b+='<h2>Files in wp-content</h2><ul>'+''.join(f'<li><code>{e(RND.sub("…",k))}</code>{f" ({c} files)" if c>1 else ""}</li>' for k,c in FL[:15])+'</ul>'
+    rest=[]
+    if cont: rest.append('content of the types '+', '.join(f'<code>{e(k)}</code>' for k in cont))
+    if l['roles']: rest.append('user roles: '+', '.join(f'<code>{e(k)}</code>' for k in l['roles']))
+    if l['caps']: rest.append(plural(len(l['caps']),'permission')+' in the user roles, such as <code>'+e(next(iter(l['caps'])))+'</code>')
+    if l['usermeta']: rest.append('user settings: '+', '.join(f'<code>{e(RND.sub("…",k))}</code>' for k in list(l['usermeta'])[:8]))
+    if l['postmeta']: rest.append('hidden fields of posts: '+', '.join(f'<code>{e(k)}</code>' for k in list(l['postmeta'])[:8]))
+    if l['terms']: rest.append('categories of the types '+', '.join(f'<code>{e(k)}</code>' for k in l['terms']))
+    if rest: b+='<h2>Also still there</h2><ul>'+''.join(f'<li>{y}</li>' for y in rest)+'</ul>'
+    t=[k for k in sorted(T) if k not in sh['tables']]; o=[k for k in sorted(O) if k not in sh['options'] and not RND.search(k)]; c=[k for k in sorted(C) if k not in sh['cron']]; com=[k for k in sh['tables']+sh['options']+sh['cron'] if k in T or k in O or k in C]
+    if t or o or c:
+        b+='<h2>How to remove it</h2><p class="warn">Make a backup of the database first. This deletes the plugin’s data for good, forms and statistics included.</p><p>Only do this after deleting the plugin, and not if you use its paid version or one of its add-ons, which may share the data. The names start with <code>wp_</code> here; your site may use another prefix.</p>'
+        if t: b+='<h3>Tables, in phpMyAdmin or another database tool</h3><pre><code>'+e('DROP TABLE IF EXISTS\n  '+',\n  '.join(f'`{k}`' for k in t)+';')+'</code></pre>'
+        if o: b+='<h3>Settings, with SQL</h3><pre><code>'+e('DELETE FROM `wp_options` WHERE option_name IN (\n  '+',\n  '.join("'"+k.replace("'","''")+"'" for k in o[:80])+'\n);')+'</code></pre>'
+        if c: b+='<h3>Scheduled tasks, with WP-CLI</h3><pre><code>'+e('\n'.join(f'wp cron event delete {k}' for k in c))+'</code></pre>'
+    if com: b+=f'<p>Not in these commands, because other plugins use the same names: '+', '.join(f'<code>{e(k)}</code>' for k in com[:12])+'. '+('The <code>wp_actionscheduler_</code> tables belong to Action Scheduler, which WooCommerce and many others share.' if any('actionscheduler' in k for k in com) else '')+'</p>'
+    b+=f'<p class="soft">Version {ver}, tested {nice(x["when"])} on a fresh WordPress 7.2 with PHP 8.5. A plugin in real use can leave more: other features, more tables, uploaded files. Temporary values that WordPress clears by itself aren’t counted. <a href="/method/">How we test</a>. <a href="/{e(d["slug"])}/">{e(n)} on PHP 8.6</a>.</p>'
+    return b,said
+def leftovers(D,nice):
+    import left
+    L=left.load(); N={d['slug']:d for d in D}; X=[(N[s],x) for s,x in L.items() if s in N]; done=[]; clean=[]; out=[]
+    for d,x in sorted(X,key=lambda y:-y[0]['installs']):
+        b,said=leftpage(d,x,nice); out.append((d,x,b,said))
+        if b is None: clean.append(d); continue
+        n=d['name']; page('leftovers/'+d['slug'],f'{n}: what stays after you delete it' if len(n)<32 else f'What {n} leaves behind'[:75],f'After deleting {n}, {said} stayed in our test. The names, and how to remove them.' if not x['still'] else f'{n} can’t be deleted normally unless one option is on. Why, and what to do.',b); done.append((d,x))
+    big=sorted(done,key=lambda y:(-len(y[1]['left']['tables']),-len(y[1]['left']['options']))); cfg=[(d,x) for d,x in done if any(f=='wp-config.php' and any(y[1:].strip() for y in df if y[0] in'+-') for f,df in x.get('core_diff',[]))]
+    lk=lambda d:f'<a href="/leftovers/{e(d["slug"])}/">{e(d["name"])}</a>'; tab=sum(bool(x['left']['tables']) for _,x in done); nohook=sum(not x['hook'] for _,x in done); day=max(x['when'] for _,x in X)
+    page('leftovers','What WordPress plugins leave behind when you delete them',f'We deleted {len(X)} popular WordPress plugins and looked at what stayed: {len(done)} left settings, tables, tasks or files. A list per plugin, with cleanup commands.',
+     f'''<h1>What plugins leave behind when you delete them</h1><p class="lead">We installed {len(X)} of the most used WordPress plugins, one at a time, opened their screens and deleted them again. {len(done)} left something on the site, {tab} of them database tables. {len(clean)} left nothing.</p>
+<p>Leaving settings isn’t always careless. Many authors keep them on purpose, so that a plugin deleted by mistake can come back as it was, and some offer an option to delete everything. {nohook} have no cleanup code at all. Settings that load on every page and tasks that nothing answers are the ones worth removing.</p>'''
+     +(f'<p>After deleting {join([lk(d) for d,_ in cfg])}, <code>wp-config.php</code> wasn’t the same as before.</p>' if cfg else '')
+     +f'''<label for="q">Find a plugin</label><input id="q" type="search" autocomplete="off"><p id="n" class="soft" role="status"></p><div class="scroll"><table><thead><tr><th scope="col">Plugin</th><th scope="col">Tables</th><th scope="col">Settings</th><th scope="col">Tasks</th><th scope="col">Files</th><th scope="col" class="wide">Has an option for it</th></tr></thead><tbody>'''
+     +''.join(f'<tr data-s="{e(d["slug"])}"><th scope="row">{lk(d)}</th>'+('<td colspan="4" class="fail">Couldn’t be deleted</td>' if x['still'] else ''.join(f'<td>{len(x["left"][k]) or "–"}</td>' for k in('tables','options','cron','files')))+f'<td class="wide">{"Yes" if x["switch"] or d["slug"]=="woocommerce" else "–"}</td></tr>' for d,x in big)
+     +f'''</tbody></table></div><h2>These left nothing</h2><p>{", ".join(f'<a href="/{e(d["slug"])}/">{e(d["name"])}</a>' for d in clean)}.</p><p class="soft">Tested up to {nice(day)} on a fresh WordPress 7.2 with PHP 8.5, with the settings as they come. “Has an option for it” means that we found such a setting in the plugin’s code; WooCommerce has a line for <code>wp-config.php</code>. Temporary values that WordPress clears by itself aren’t counted.</p>''',True)
+    json.dump([dict(plugin=d['slug'],version=x['version'],tested=x['when'],deleted=not x['still'],cleanup_code=x['hook'],tables=sorted(x['left']['tables']),options=sorted(x['left']['options']),cron=sorted(x['left']['cron']),files=sorted(x['left']['files']),usermeta=sorted(x['left']['usermeta']),capabilities=sorted(x['left']['caps']),shared_names=sorted(set(sum(x['shared'].values(),[])))) for d,x,_,_ in out],open(S+'/data/leftovers.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+    print('leftovers: pages',len(done),'clean',len(clean),'tables',tab,'wp-config',[d['slug'] for d,_ in cfg]); return {d['slug']:said for d,x,b,said in out if b}
+def join(l,w='and'): return l[0] if len(l)==1 else ', '.join(l[:-1])+f' {w} '+l[-1] if l else ''
 def build():
     D=load(); shutil.rmtree(S,ignore_errors=True); os.makedirs(S)
     open(S+'/style.css','w',encoding='utf-8',newline='\n').write(CSS)
@@ -140,6 +209,7 @@ def build():
 <p>On PHP 8.6, {cnt["clean"]} ran clean, {cnt["dep"]} logged deprecations{", "+plural(cnt["warn"],"plugin")+" logged a new warning or notice" if cnt["warn"] else ""} and {cnt["fail"] or "none"} hit an error. A deprecation is advance notice of a later change; the plugin keeps working. This is a test of page loads, not of every feature: <a href="/method/">what we do and don’t check</a>.</p>
 <label for="q">Find a plugin</label><input id="q" type="search" autocomplete="off"><p id="n" class="soft" role="status"></p>
 <div class="scroll"><table><thead><tr><th scope="col">Plugin</th><th scope="col" class="wide">Version</th><th scope="col" class="wide">Installs</th><th scope="col">PHP 8.4</th><th scope="col">PHP 8.5</th><th scope="col">PHP 8.6</th></tr></thead><tbody>{rows}</tbody></table></div><p class="soft">Last tested {nice(day)}.</p>''',True)
+    os.makedirs(S+'/data',exist_ok=True); LEFT=leftovers(D,nice)
     for d in D:
         n=d['name']; b=f'<h1>Does {e(n)} work on PHP 8.6?</h1><p class="lead">{summary(d)}</p><p class="soft">Version {e(d["version"])}, tested {nice(d["when"])} on WordPress 7.2. {num(d["installs"])} installs according to WordPress.org.</p>'
         b+='<h2>Result per PHP version</h2><div class="scroll"><table><thead><tr><th scope="col">PHP</th><th scope="col">Result</th><th scope="col">Pages opened</th><th scope="col">Messages while running</th><th scope="col">Messages in the code</th></tr></thead><tbody>'
@@ -169,6 +239,7 @@ def build():
         if d['php'][V[2]]['ok']: b+=f'<h2>What we opened</h2><p>The home page, a post, search, the feed, the REST API, the login page, the main dashboard screens and scheduled tasks'+(f', plus {plural(len(own),"screen")} {who(d,n)}: {e(", ".join(own))}' if own else '')+f'. Then we switched the plugin off again. PHP also read all {d["php"][V[2]]["files"]:,} PHP files of the plugin.</p>'
         if d['php'][V[2]]['ok'] and closed(d): b+=f'<p>Not opened, on any of the three PHP versions: {e(", ".join(closed(d)))}. Some screens only work after a setup step or a click inside WordPress, so we don’t count that against the plugin.</p>'
         if d['needs']: b+=f'<p>It needs {e(", ".join(d["needs"]))}, which was active too.</p>'
+        if d['slug'] in LEFT: b+=f'<h2>If you delete it</h2><p>In our test, {LEFT[d["slug"]]} stayed. <a href="/leftovers/{e(d["slug"])}/">What {e(n)} leaves behind</a></p>' if not LEFT[d['slug']].startswith('can’t') else f'<h2>If you delete it</h2><p><a href="/leftovers/{e(d["slug"])}/">In our test it couldn’t be deleted normally</a>.</p>'
         b+=f'<p>The author asks for PHP {e(d["requires_php"]) if d["requires_php"] else "(nothing stated)"} or newer. <a href="https://wordpress.org/plugins/{e(d["slug"])}/">{e(n)} on WordPress.org</a>. Before you switch a live site, try it on a copy: your theme and other plugins count too.</p>'
         page(d['slug'],f'{n} on PHP 8.6: test result',f'{n} {d["version"]} on PHP 8.6: {LABEL[d["v"][V[2]]].lower()}. Tested on WordPress 7.2 with PHP 8.4, 8.5 and 8.6, with the exact messages and lines.',b)
     names={d['slug']:d['name'] for d in D}; lis=''
@@ -181,11 +252,11 @@ def build():
     page('messages','PHP deprecation messages in WordPress plugins, explained','What the new PHP 8.6 deprecation messages mean, how to fix them and which popular WordPress plugins have them.',f'<h1>PHP messages, explained</h1><p class="lead">The deprecations we meet most in plugin code. None of them stops a plugin today.</p><ul class="log">{lis}</ul>')
     page('method','How we test WordPress plugins on PHP 8.6','What the test does, what it leaves out, and how the results are judged.',f'''<h1>How we test</h1><p class="lead">Every plugin gets a fresh WordPress 7.2 for each PHP version: {", ".join(V)}. Nothing else is installed except plugins it needs.</p>
 <h2>What happens</h2><ul><li>We activate the newest version from WordPress.org.</li><li>We open 14 fixed addresses: public pages, login, the main dashboard screens and scheduled tasks. Then up to 12 screens the plugin adds to the dashboard.</li><li>We switch the plugin off.</li><li>PHP reads every PHP file of the plugin and reports what it can see without running it.</li><li>We record every message PHP logs from the plugin’s own files.</li><li>Errors and new warnings only count when a second, separate run shows them again.</li></ul>
-<h2>What the results mean</h2><ul><li><span class="clean">Clean</span>: no deprecation message, and no warning that PHP 8.4 doesn’t give as well.</li><li><span class="dep">Deprecated</span>: it works, and PHP announces that something will change in a future version.</li><li><span class="warn">Warnings</span>: it works, but logs a warning that PHP 8.4 doesn’t give.</li><li><span class="fail">Errors</span>: at least one page failed that works on PHP 8.4.</li><li><span class="blocked">Not tested</span>: the plugin needs the internet to start, which our bench doesn’t have.</li></ul>
+<h2>What stays after deleting a plugin</h2><p>On a separate fresh site with PHP 8.5 we activate the plugin, open the same pages and up to 12 of its own screens, switch it off and delete it the way the Plugins page does. Then we compare database and files with a site that went through the same visit without the plugin. What WordPress itself adds is left out.</p><h2>What the results mean</h2><ul><li><span class="clean">Clean</span>: no deprecation message, and no warning that PHP 8.4 doesn’t give as well.</li><li><span class="dep">Deprecated</span>: it works, and PHP announces that something will change in a future version.</li><li><span class="warn">Warnings</span>: it works, but logs a warning that PHP 8.4 doesn’t give.</li><li><span class="fail">Errors</span>: at least one page failed that works on PHP 8.4.</li><li><span class="blocked">Not tested</span>: the plugin needs the internet to start, which our bench doesn’t have.</li></ul>
 <h2>What we don’t test</h2><ul><li>Forms, payments, imports, editors in a browser, or anything that needs an account or a licence.</li><li>Themes, combinations of plugins and paid versions.</li><li>Anything that needs the internet: the bench has no connection, and messages caused by that are left out.</li><li>Speed. Linux: the bench runs PHP’s official Windows builds, where a few extensions differ.</li></ul>
 <p>So “clean” means that our visit went well, not that every feature works. Try an upgrade on a copy of your site first.</p>''')
     tabl=[dict(plugin=d['slug'],name=d['name'],version=d['version'],tested=d['when'],installs=d['installs'],**{f'php_{SH[v]}':d['v'][v] for v in V},**{f'messages_{SH[v]}':len(d['php'][v]['ms']) for v in V}) for d in D]
-    page('data','Download the plugin test results','All results as CSV and JSON, free to use with a link.',f'<h1>Download the results</h1><p class="lead">One line per plugin, with the result for each PHP version.</p><ul><li><a href="/data/results.csv">results.csv</a></li><li><a href="/data/results.json">results.json</a></li></ul><p>Free to use under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: name “Tollward plugin tests” and link to this site.</p>')
+    page('data','Download the plugin test results','All results as CSV and JSON, free to use with a link.',f'<h1>Download the results</h1><p class="lead">One line per plugin, with the result for each PHP version.</p><ul><li><a href="/data/results.csv">results.csv</a></li><li><a href="/data/results.json">results.json</a></li><li><a href="/data/leftovers.json">leftovers.json</a>: what stayed after deleting each plugin</li></ul><p>Free to use under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: name “Tollward plugin tests” and link to this site.</p>')
     with open(S+'/data/results.csv','w',encoding='utf-8',newline='') as f: w=csv.DictWriter(f,tabl[0].keys()); w.writeheader(); w.writerows(tabl)
     json.dump(tabl,open(S+'/data/results.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
     open(S+'/sitemap.xml','w',newline='\n').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{e(u)}{"" if u.endswith("/") else "/"}</loc><lastmod>{day}</lastmod></url>' for u in URLS)+'</urlset>')

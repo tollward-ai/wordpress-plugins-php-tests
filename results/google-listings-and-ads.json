@@ -13,13 +13,13 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/firebase/php-jwt/src/CachedKeySet.php",
      "line": 78
     },
     {
      "kind": "Deprecated",
-     "text": "Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/firebase/php-jwt/src/CachedKeySet.php",
      "line": 78
     },
@@ -43,13 +43,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/firebase/php-jwt/src/JWT.php",
      "line": 199
     },
     {
      "kind": "Deprecated",
-     "text": "Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/firebase/php-jwt/src/JWT.php",
      "line": 199
     },
@@ -121,25 +121,25 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Ads\\GoogleAds\\Lib\\V23\\LogMessageFormatter::__construct(): Implicitly marking parameter $infoRedactor as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/googleads/google-ads-php/src/Google/Ads/GoogleAds/Lib/V23/LogMessageFormatter.php",
-     "line": 35
-    },
-    {
-     "kind": "Deprecated",
      "text": "Google\\Ads\\GoogleAds\\Lib\\V23\\LogMessageFormatter::__construct(): Implicitly marking parameter $statusMetadataExtractor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/googleads/google-ads-php/src/Google/Ads/GoogleAds/Lib/V23/LogMessageFormatter.php",
      "line": 35
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Ads\\GoogleAds\\Lib\\V23\\ServerStreamingGoogleAdsExceptionMiddleware::__construct(): Implicitly marking parameter $nextHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Google\\Ads\\GoogleAds\\Lib\\V23\\LogMessageFormatter::__construct(): Implicitly marking parameter $infoRedactor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/googleads/google-ads-php/src/Google/Ads/GoogleAds/Lib/V23/LogMessageFormatter.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Ads\\GoogleAds\\Lib\\V23\\ServerStreamingGoogleAdsExceptionMiddleware::__construct(): Implicitly marking parameter $statusMetadataExtractor as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/googleads/google-ads-php/src/Google/Ads/GoogleAds/Lib/V23/ServerStreamingGoogleAdsExceptionMiddleware.php",
      "line": 40
     },
     {
      "kind": "Deprecated",
-     "text": "Google\\Ads\\GoogleAds\\Lib\\V23\\ServerStreamingGoogleAdsExceptionMiddleware::__construct(): Implicitly marking parameter $statusMetadataExtractor as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Google\\Ads\\GoogleAds\\Lib\\V23\\ServerStreamingGoogleAdsExceptionMiddleware::__construct(): Implicitly marking parameter $nextHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/googleads/google-ads-php/src/Google/Ads/GoogleAds/Lib/V23/ServerStreamingGoogleAdsExceptionMiddleware.php",
      "line": 40
     },

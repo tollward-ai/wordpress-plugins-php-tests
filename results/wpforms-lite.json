@@ -13,13 +13,13 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
      "line": 27
     },
     {
      "kind": "Deprecated",
-     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
      "line": 27
     },
@@ -68,13 +68,13 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
      "line": 27
     },
     {
      "kind": "Deprecated",
-     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
      "line": 27
     },
@@ -123,13 +123,13 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
      "line": 27
     },
     {
      "kind": "Deprecated",
-     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
      "line": 27
     },

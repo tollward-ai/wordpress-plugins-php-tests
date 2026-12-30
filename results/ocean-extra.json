@@ -13,13 +13,13 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "includes/themepanel/includes/libs/vendor/enshrined/svg-sanitize/src/Exceptions/NestingException.php",
      "line": 21
     },
     {
      "kind": "Deprecated",
-     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "includes/themepanel/includes/libs/vendor/enshrined/svg-sanitize/src/Exceptions/NestingException.php",
      "line": 21
     }
@@ -32,13 +32,13 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "includes/themepanel/includes/libs/vendor/enshrined/svg-sanitize/src/Exceptions/NestingException.php",
      "line": 21
     },
     {
      "kind": "Deprecated",
-     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "includes/themepanel/includes/libs/vendor/enshrined/svg-sanitize/src/Exceptions/NestingException.php",
      "line": 21
     }
@@ -51,13 +51,13 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "includes/themepanel/includes/libs/vendor/enshrined/svg-sanitize/src/Exceptions/NestingException.php",
      "line": 21
     },
     {
      "kind": "Deprecated",
-     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "enshrined\\svgSanitize\\Exceptions\\NestingException::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "includes/themepanel/includes/libs/vendor/enshrined/svg-sanitize/src/Exceptions/NestingException.php",
      "line": 21
     }

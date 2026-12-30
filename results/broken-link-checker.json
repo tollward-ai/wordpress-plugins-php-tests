@@ -43,13 +43,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/handlers/class-origins-handler.php",
      "line": 113
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/handlers/class-origins-handler.php",
      "line": 113
     },
@@ -127,13 +127,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/processors/class-main.php",
      "line": 832
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/processors/class-main.php",
      "line": 832
     },
@@ -230,13 +230,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/handlers/class-origins-handler.php",
      "line": 113
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/handlers/class-origins-handler.php",
      "line": 113
     },
@@ -314,13 +314,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/processors/class-main.php",
      "line": 832
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/processors/class-main.php",
      "line": 832
     },
@@ -450,13 +450,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/handlers/class-origins-handler.php",
      "line": 113
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/handlers/class-origins-handler.php",
      "line": 113
     },
@@ -534,13 +534,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/processors/class-main.php",
      "line": 832
     },
     {
      "kind": "Deprecated",
-     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "app/broken-links-actions/processors/class-main.php",
      "line": 832
     },

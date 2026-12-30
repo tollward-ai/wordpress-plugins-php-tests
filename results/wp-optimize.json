@@ -37,13 +37,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $parseMode as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $disableNotification as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
      "line": 84
     },
     {
      "kind": "Deprecated",
-     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $disableNotification as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $parseMode as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
      "line": 84
     },

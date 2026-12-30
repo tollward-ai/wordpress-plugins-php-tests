@@ -13,19 +13,7 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_Cached::__construct(): Implicitly marking parameter $YminusX as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/Cached.php",
-     "line": 43
-    },
-    {
-     "kind": "Deprecated",
      "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_Cached::__construct(): Implicitly marking parameter $Z as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/Cached.php",
-     "line": 43
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_Cached::__construct(): Implicitly marking parameter $YplusX as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/Cached.php",
      "line": 43
     },
@@ -37,7 +25,19 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P1p1::__construct(): Implicitly marking parameter $x as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_Cached::__construct(): Implicitly marking parameter $YplusX as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/Cached.php",
+     "line": 43
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_Cached::__construct(): Implicitly marking parameter $YminusX as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/Cached.php",
+     "line": 43
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P1p1::__construct(): Implicitly marking parameter $t as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P1p1.php",
      "line": 45
     },
@@ -49,21 +49,15 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P1p1::__construct(): Implicitly marking parameter $t as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P1p1.php",
-     "line": 45
-    },
-    {
-     "kind": "Deprecated",
      "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P1p1::__construct(): Implicitly marking parameter $z as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P1p1.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P2::__construct(): Implicitly marking parameter $z as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P2.php",
-     "line": 37
+     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P1p1::__construct(): Implicitly marking parameter $x as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P1p1.php",
+     "line": 45
     },
     {
      "kind": "Deprecated",
@@ -79,19 +73,19 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P3::__construct(): Implicitly marking parameter $t as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P3.php",
-     "line": 43
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P3::__construct(): Implicitly marking parameter $y as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P3.php",
-     "line": 43
+     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P2::__construct(): Implicitly marking parameter $z as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P2.php",
+     "line": 37
     },
     {
      "kind": "Deprecated",
      "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P3::__construct(): Implicitly marking parameter $z as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P3.php",
+     "line": 43
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P3::__construct(): Implicitly marking parameter $t as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P3.php",
      "line": 43
     },
@@ -103,9 +97,9 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_Precomp::__construct(): Implicitly marking parameter $xy2d as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/Precomp.php",
-     "line": 39
+     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_P3::__construct(): Implicitly marking parameter $y as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/P3.php",
+     "line": 43
     },
     {
      "kind": "Deprecated",
@@ -116,6 +110,12 @@
     {
      "kind": "Deprecated",
      "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_Precomp::__construct(): Implicitly marking parameter $yplusx as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/Precomp.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ParagonIE_Sodium_Core32_Curve25519_Ge_Precomp::__construct(): Implicitly marking parameter $xy2d as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "crypto/vendor/paragonie/sodium_compat/src/Core32/Curve25519/Ge/Precomp.php",
      "line": 39
     }

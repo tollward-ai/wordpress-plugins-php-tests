@@ -85,13 +85,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $reader as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $serializer as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "admin/predis.php",
      "line": 13452
     },
     {
      "kind": "Deprecated",
-     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $serializer as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $reader as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "admin/predis.php",
      "line": 13452
     },

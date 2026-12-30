@@ -139,21 +139,15 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/AccessToken.php",
-     "line": 67
-    },
-    {
-     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/AccessToken.php",
      "line": 67
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 89
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/AccessToken.php",
+     "line": 67
     },
     {
      "kind": "Deprecated",
@@ -169,6 +163,18 @@
     },
     {
      "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 119
@@ -181,13 +187,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 119
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -199,13 +199,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -217,13 +217,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 200
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 200
     },
@@ -247,12 +247,6 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 240
-    },
-    {
-     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
@@ -262,6 +256,18 @@
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 240
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 291
     },
     {
      "kind": "Deprecated",
@@ -277,19 +283,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 291
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
@@ -325,12 +325,6 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
-     "line": 45
-    },
-    {
-     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
@@ -338,6 +332,12 @@
     {
      "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
@@ -391,13 +391,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/Credentials/GCECredentials.php",
      "line": 169
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/Credentials/GCECredentials.php",
      "line": 169
     },
@@ -565,13 +565,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/GCECache.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/GCECache.php",
      "line": 45
     },
@@ -902,13 +902,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/AccessToken.php",
      "line": 67
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/AccessToken.php",
      "line": 67
     },
@@ -932,6 +932,12 @@
     },
     {
      "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 119
@@ -944,13 +950,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 119
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -962,13 +962,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -980,13 +980,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 200
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 200
     },
@@ -1010,12 +1010,6 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 240
-    },
-    {
-     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
@@ -1025,6 +1019,18 @@
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 240
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 291
     },
     {
      "kind": "Deprecated",
@@ -1040,19 +1046,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 291
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
@@ -1088,12 +1088,6 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
-     "line": 45
-    },
-    {
-     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
@@ -1101,6 +1095,12 @@
     {
      "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
@@ -1154,13 +1154,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/Credentials/GCECredentials.php",
      "line": 169
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/Credentials/GCECredentials.php",
      "line": 169
     },
@@ -1328,13 +1328,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/GCECache.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/GCECache.php",
      "line": 45
     },
@@ -1677,13 +1677,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/AccessToken.php",
      "line": 67
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/AccessToken.php",
      "line": 67
     },
@@ -1707,6 +1707,12 @@
     },
     {
      "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 119
@@ -1719,13 +1725,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 119
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -1737,13 +1737,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -1755,13 +1755,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 200
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 200
     },
@@ -1785,12 +1785,6 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 240
-    },
-    {
-     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
@@ -1800,6 +1794,18 @@
      "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 240
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 291
     },
     {
      "kind": "Deprecated",
@@ -1815,19 +1821,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 291
-    },
-    {
-     "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
@@ -1863,12 +1863,6 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
-     "line": 45
-    },
-    {
-     "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
@@ -1876,6 +1870,12 @@
     {
      "kind": "Deprecated",
      "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
@@ -1929,13 +1929,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/Credentials/GCECredentials.php",
      "line": 169
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $universeDomain as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/Credentials/GCECredentials.php",
      "line": 169
     },
@@ -2103,13 +2103,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/GCECache.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ForminatorGoogleAddon\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "addons/pro/googlesheet/lib/external/vendor-prefixed/google/auth/src/GCECache.php",
      "line": 45
     },

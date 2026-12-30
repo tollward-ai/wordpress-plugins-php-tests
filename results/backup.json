@@ -73,13 +73,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3160
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3160
     },
@@ -103,13 +103,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3244
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3244
     },
@@ -175,13 +175,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
      "line": 1299
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
      "line": 1299
     },
@@ -314,13 +314,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3160
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3160
     },
@@ -344,13 +344,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3244
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3244
     },
@@ -416,13 +416,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
      "line": 1299
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
      "line": 1299
     },
@@ -561,13 +561,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3160
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3160
     },
@@ -591,13 +591,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3244
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
      "line": 3244
     },
@@ -663,13 +663,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
      "line": 1299
     },
     {
      "kind": "Deprecated",
-     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
      "line": 1299
     },

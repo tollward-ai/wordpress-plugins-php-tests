@@ -465,13 +465,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/ban-users/Ban.php",
      "line": 34
     },
     {
      "kind": "Deprecated",
-     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/ban-users/Ban.php",
      "line": 34
     },
@@ -483,13 +483,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $chunk_scanner as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $package_factory as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/file-change/scanner.php",
      "line": 68
     },
     {
      "kind": "Deprecated",
-     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $chunk_scanner as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/file-change/scanner.php",
      "line": 68
     },
@@ -501,7 +501,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $package_factory as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/file-change/scanner.php",
      "line": 68
     },
@@ -543,13 +543,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $pid as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $body as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/site-scanner/api.php",
      "line": 285
     },
     {
      "kind": "Deprecated",
-     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $body as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $pid as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/site-scanner/api.php",
      "line": 285
     },
@@ -1013,13 +1013,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/ban-users/Ban.php",
      "line": 34
     },
     {
      "kind": "Deprecated",
-     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/ban-users/Ban.php",
      "line": 34
     },
@@ -1601,13 +1601,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/ban-users/Ban.php",
      "line": 34
     },
     {
      "kind": "Deprecated",
-     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "core/modules/ban-users/Ban.php",
      "line": 34
     },

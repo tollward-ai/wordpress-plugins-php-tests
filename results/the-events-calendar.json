@@ -851,13 +851,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
      "line": 103
     },
     {
      "kind": "Deprecated",
-     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
      "line": 103
     },
@@ -1855,13 +1855,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
      "line": 103
     },
     {
      "kind": "Deprecated",
-     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
      "line": 103
     },
@@ -3074,13 +3074,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
      "line": 103
     },
     {
      "kind": "Deprecated",
-     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
      "line": 103
     },

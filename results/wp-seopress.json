@@ -55,13 +55,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/AccessToken.php",
      "line": 67
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/AccessToken.php",
      "line": 67
     },
@@ -85,6 +85,12 @@
     },
     {
      "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
      "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 119
@@ -97,19 +103,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 119
-    },
-    {
-     "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 145
-    },
-    {
-     "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -121,15 +115,15 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 200
+     "line": 145
     },
     {
      "kind": "Deprecated",
@@ -145,9 +139,9 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 221
+     "line": 200
     },
     {
      "kind": "Deprecated",
@@ -163,7 +157,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 221
+    },
+    {
+     "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
     },
@@ -175,19 +175,19 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 291
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 291
     },
@@ -205,13 +205,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
@@ -247,13 +247,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
@@ -295,13 +295,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $accessToken as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Credentials/ExternalAccountCredentials.php",
      "line": 197
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $accessToken as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Credentials/ExternalAccountCredentials.php",
      "line": 197
     },
@@ -481,13 +481,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/GCECache.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/GCECache.php",
      "line": 45
     },
@@ -517,25 +517,25 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
-     "line": 61
-    },
-    {
-     "kind": "Deprecated",
      "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
      "line": 61
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
      "line": 55
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
      "line": 55
     },
@@ -644,13 +644,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/AccessToken.php",
      "line": 67
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/AccessToken.php",
      "line": 67
     },
@@ -674,6 +674,12 @@
     },
     {
      "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
      "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 119
@@ -686,19 +692,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 119
-    },
-    {
-     "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 145
-    },
-    {
-     "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -710,15 +704,15 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 200
+     "line": 145
     },
     {
      "kind": "Deprecated",
@@ -734,9 +728,9 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 221
+     "line": 200
     },
     {
      "kind": "Deprecated",
@@ -752,7 +746,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 221
+    },
+    {
+     "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
     },
@@ -764,19 +764,19 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 291
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 291
     },
@@ -794,13 +794,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
@@ -836,13 +836,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
@@ -884,13 +884,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $accessToken as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Credentials/ExternalAccountCredentials.php",
      "line": 197
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $accessToken as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Credentials/ExternalAccountCredentials.php",
      "line": 197
     },
@@ -1070,13 +1070,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/GCECache.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/GCECache.php",
      "line": 45
     },
@@ -1106,25 +1106,25 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
-     "line": 61
-    },
-    {
-     "kind": "Deprecated",
      "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
      "line": 61
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
      "line": 55
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
      "line": 55
     },
@@ -1233,13 +1233,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/AccessToken.php",
      "line": 67
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/AccessToken.php",
      "line": 67
     },
@@ -1263,6 +1263,12 @@
     },
     {
      "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
      "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 119
@@ -1275,19 +1281,7 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 119
-    },
-    {
-     "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 145
-    },
-    {
-     "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
@@ -1299,15 +1293,15 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 145
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 200
+     "line": 145
     },
     {
      "kind": "Deprecated",
@@ -1323,9 +1317,9 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
-     "line": 221
+     "line": 200
     },
     {
      "kind": "Deprecated",
@@ -1341,7 +1335,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 221
+    },
+    {
+     "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
     },
@@ -1353,19 +1353,19 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 240
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 291
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/ApplicationDefaultCredentials.php",
      "line": 291
     },
@@ -1383,13 +1383,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $imdsv2SessionTokenUrl as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\AwsNativeSource::__construct(): Implicitly marking parameter $regionUrl as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/AwsNativeSource.php",
      "line": 47
     },
@@ -1425,13 +1425,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $format as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\CredentialSource\\UrlSource::__construct(): Implicitly marking parameter $subjectTokenFieldName as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/CredentialSource/UrlSource.php",
      "line": 45
     },
@@ -1473,13 +1473,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $accessToken as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Credentials/ExternalAccountCredentials.php",
      "line": 197
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Credentials\\ExternalAccountCredentials::getProjectId(): Implicitly marking parameter $accessToken as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Credentials/ExternalAccountCredentials.php",
      "line": 197
     },
@@ -1659,13 +1659,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/GCECache.php",
      "line": 45
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/GCECache.php",
      "line": 45
     },
@@ -1695,25 +1695,25 @@
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
-     "line": 61
-    },
-    {
-     "kind": "Deprecated",
      "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
      "line": 61
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
      "line": 55
     },
     {
      "kind": "Deprecated",
-     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "SEOPress\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
      "line": 55
     },

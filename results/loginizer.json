@@ -13,12 +13,6 @@
    "in_code": [
     {
      "kind": "Deprecated",
-     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
-     "line": 93
-    },
-    {
-     "kind": "Deprecated",
      "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
      "line": 93
@@ -26,6 +20,12 @@
     {
      "kind": "Deprecated",
      "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
      "line": 93
     },
@@ -67,12 +67,6 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
-     "file": "lib/hybridauth/Hybridauth.php",
-     "line": 63
-    },
-    {
-     "kind": "Deprecated",
      "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "lib/hybridauth/Hybridauth.php",
      "line": 63
@@ -80,6 +74,12 @@
     {
      "kind": "Deprecated",
      "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 63
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "lib/hybridauth/Hybridauth.php",
      "line": 63
     }

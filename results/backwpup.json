@@ -1321,13 +1321,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $sleeper as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $timer as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/swiftmailer/swiftmailer/lib/classes/Swift/Plugins/ThrottlerPlugin.php",
      "line": 79
     },
     {
      "kind": "Deprecated",
-     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $timer as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $sleeper as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/swiftmailer/swiftmailer/lib/classes/Swift/Plugins/ThrottlerPlugin.php",
      "line": 79
     },
@@ -2666,13 +2666,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $sleeper as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $timer as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/swiftmailer/swiftmailer/lib/classes/Swift/Plugins/ThrottlerPlugin.php",
      "line": 79
     },
     {
      "kind": "Deprecated",
-     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $timer as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $sleeper as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/swiftmailer/swiftmailer/lib/classes/Swift/Plugins/ThrottlerPlugin.php",
      "line": 79
     },
@@ -4017,13 +4017,13 @@
     },
     {
      "kind": "Deprecated",
-     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $sleeper as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $timer as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/swiftmailer/swiftmailer/lib/classes/Swift/Plugins/ThrottlerPlugin.php",
      "line": 79
     },
     {
      "kind": "Deprecated",
-     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $timer as nullable is deprecated, the explicit nullable type must be used instead",
+     "text": "Swift_Plugins_ThrottlerPlugin::__construct(): Implicitly marking parameter $sleeper as nullable is deprecated, the explicit nullable type must be used instead",
      "file": "vendor/swiftmailer/swiftmailer/lib/classes/Swift/Plugins/ThrottlerPlugin.php",
      "line": 79
     },

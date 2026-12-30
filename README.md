@@ -14,6 +14,9 @@ For every plugin and every PHP version:
 
 An error or a new warning only counts when a second, separate run shows it again and PHP 8.4 doesn't give it too.
 
+## What stays after deleting a plugin
+`bin/leftovers.py` installs a plugin on a fresh site, opens its screens, deletes it the way WordPress does and compares database and files with a site that never had it. The result is in `leftovers.json` and at https://plugins.tollward.com/leftovers/. `bin/test-commands.py` runs all clean-up SQL from the pages on a WordPress database.
+
 ## What it doesn't do
 It doesn't submit forms, take payments, use a browser, test themes, paid versions or combinations of plugins. The bench has no internet connection and runs PHP's official Windows builds. "Clean" means the visit went well, not that every feature works.
 
