@@ -1,0 +1,163 @@
+{
+ "plugin": "google-site-kit",
+ "name": "Site Kit by Google",
+ "version": "1.194.0",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWK.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWK.php",
+     "line": 87
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::decode(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWK.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWK.php",
+     "line": 87
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::decode(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWK.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWK.php",
+     "line": 87
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::decode(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Google\\Site_Kit_Dependencies\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "third-party/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using \"is\" as a class name is deprecated since 8.6",
+     "file": "third-party/guzzlehttp/promises/src/Is.php",
+     "line": 6
+    }
+   ]
+  }
+ }
+}

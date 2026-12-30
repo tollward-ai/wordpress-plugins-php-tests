@@ -1,0 +1,28 @@
+{
+ "plugin": "font-awesome",
+ "name": "Font Awesome",
+ "version": "5.2.1",
+ "tested": "2026-12-30",
+ "second_run": true,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "blocked",
+   "pages": 14,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "blocked",
+   "pages": 14,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "blocked",
+   "pages": 14,
+   "messages": [],
+   "in_code": []
+  }
+ }
+}

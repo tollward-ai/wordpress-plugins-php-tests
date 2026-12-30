@@ -1,0 +1,35 @@
+{
+ "plugin": "really-simple-ssl",
+ "name": "Really Simple Security",
+ "version": "9.8.5",
+ "tested": "2026-12-30",
+ "second_run": true,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "security/wordpress/two-fa/class-rsssl-two-factor-on-board-api.php",
+     "line": 31
+    }
+   ]
+  }
+ }
+}

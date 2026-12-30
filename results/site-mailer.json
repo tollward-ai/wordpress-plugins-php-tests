@@ -1,0 +1,53 @@
+{
+ "plugin": "site-mailer",
+ "name": "Site Mailer",
+ "version": "1.4.9",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 373
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 377
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 381
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 384
+    }
+   ]
+  }
+ }
+}

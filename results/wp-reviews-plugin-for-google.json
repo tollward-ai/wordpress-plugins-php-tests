@@ -1,0 +1,48 @@
+{
+ "plugin": "wp-reviews-plugin-for-google",
+ "name": "Widgets for Google Reviews",
+ "version": "15.2",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "tabs/free-widget-configurator.php",
+     "line": 107,
+     "seen_on": [
+      "own: wp-reviews-plugin-for-google/settings.php"
+     ]
+    }
+   ],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "tabs/free-widget-configurator.php",
+     "line": 107,
+     "seen_on": [
+      "own: wp-reviews-plugin-for-google/settings.php"
+     ]
+    }
+   ],
+   "in_code": []
+  }
+ }
+}

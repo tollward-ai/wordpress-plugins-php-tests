@@ -1,0 +1,58 @@
+{
+ "plugin": "google-sitemap-generator",
+ "name": "XML Sitemap Generator for Google",
+ "version": "4.1.26",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Automatic conversion of false to array is deprecated",
+     "file": "sitemap.php",
+     "line": 418,
+     "seen_on": [
+      "dashboard"
+     ]
+    }
+   ],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Automatic conversion of false to array is deprecated",
+     "file": "sitemap.php",
+     "line": 418,
+     "seen_on": [
+      "dashboard"
+     ]
+    }
+   ],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Automatic conversion of false to array is deprecated",
+     "file": "sitemap.php",
+     "line": 418,
+     "seen_on": [
+      "dashboard"
+     ]
+    }
+   ],
+   "in_code": []
+  }
+ }
+}

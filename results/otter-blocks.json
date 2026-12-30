@@ -1,0 +1,150 @@
+{
+ "plugin": "otter-blocks",
+ "name": "Otter Blocks",
+ "version": "3.2.16",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 18,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 18,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 18,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 406,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 445,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 858,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 900,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 951,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 1020,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "users"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/Tracker.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/integrations/class-form-utils.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 406
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 445
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 858
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 900
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 951
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning from a finally block is deprecated",
+     "file": "inc/server/class-form-server.php",
+     "line": 1020
+    }
+   ]
+  }
+ }
+}

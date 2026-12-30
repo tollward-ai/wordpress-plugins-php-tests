@@ -1,0 +1,58 @@
+{
+ "plugin": "wp-google-maps",
+ "name": "WP Go Maps",
+ "version": "10.2.09",
+ "tested": "2026-12-30",
+ "second_run": true,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 19,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "str_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated",
+     "file": "includes/class.system-info.php",
+     "line": 66,
+     "seen_on": [
+      "own: wp-google-maps-menu-support"
+     ]
+    }
+   ],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 19,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "str_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated",
+     "file": "includes/class.system-info.php",
+     "line": 66,
+     "seen_on": [
+      "own: wp-google-maps-menu-support"
+     ]
+    }
+   ],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 19,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "str_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated",
+     "file": "includes/class.system-info.php",
+     "line": 66,
+     "seen_on": [
+      "own: wp-google-maps-menu-support"
+     ]
+    }
+   ],
+   "in_code": []
+  }
+ }
+}

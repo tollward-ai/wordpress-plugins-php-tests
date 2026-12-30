@@ -1,0 +1,146 @@
+{
+ "plugin": "elementor",
+ "name": "Elementor",
+ "version": "4.4.5",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Automatic conversion of false to array is deprecated",
+     "file": "includes/api.php",
+     "line": 181,
+     "seen_on": [
+      "home"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\App\\Modules\\ImportExportCustomization\\Processes\\Import::__construct(): Implicitly marking parameter $old_instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/modules/import-export-customization/processes/import.php",
+     "line": 165
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\App\\Modules\\ImportExport\\Processes\\Import::__construct(): Implicitly marking parameter $old_instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/modules/import-export/processes/import.php",
+     "line": 152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\Core\\Utils\\ImportExport\\WP_Exporter::wxr_authors_list(): Implicitly marking parameter $post_ids as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/utils/import-export/wp-exporter.php",
+     "line": 333
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Automatic conversion of false to array is deprecated",
+     "file": "includes/api.php",
+     "line": 181,
+     "seen_on": [
+      "home"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\App\\Modules\\ImportExportCustomization\\Processes\\Import::__construct(): Implicitly marking parameter $old_instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/modules/import-export-customization/processes/import.php",
+     "line": 165
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\App\\Modules\\ImportExport\\Processes\\Import::__construct(): Implicitly marking parameter $old_instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/modules/import-export/processes/import.php",
+     "line": 152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\Core\\Utils\\ImportExport\\WP_Exporter::wxr_authors_list(): Implicitly marking parameter $post_ids as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/utils/import-export/wp-exporter.php",
+     "line": 333
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Automatic conversion of false to array is deprecated",
+     "file": "includes/api.php",
+     "line": 181,
+     "seen_on": [
+      "home"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "modules/atomic-widgets/prop-dependencies/manager.php",
+     "line": 49,
+     "seen_on": [
+      "home"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "modules/wp-rest/base/query.php",
+     "line": 13,
+     "seen_on": [
+      "rest api",
+      "new post"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\App\\Modules\\ImportExportCustomization\\Processes\\Import::__construct(): Implicitly marking parameter $old_instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/modules/import-export-customization/processes/import.php",
+     "line": 165
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\App\\Modules\\ImportExport\\Processes\\Import::__construct(): Implicitly marking parameter $old_instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/modules/import-export/processes/import.php",
+     "line": 152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Elementor\\Core\\Utils\\ImportExport\\WP_Exporter::wxr_authors_list(): Implicitly marking parameter $post_ids as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/utils/import-export/wp-exporter.php",
+     "line": 333
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "modules/atomic-widgets/prop-dependencies/manager.php",
+     "line": 49
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "modules/wp-rest/base/query.php",
+     "line": 13
+    }
+   ]
+  }
+ }
+}

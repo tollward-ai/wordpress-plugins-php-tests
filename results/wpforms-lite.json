@@ -1,0 +1,175 @@
+{
+ "plugin": "wpforms-lite",
+ "name": "WPForms",
+ "version": "2.0.6",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\SelectorNode::__construct(): Implicitly marking parameter $pseudoElement as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/SelectorNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Parser\\Parser::__construct(): Implicitly marking parameter $tokenizer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Parser/Parser.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\XPath\\Translator::__construct(): Implicitly marking parameter $parser as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/XPath/Translator.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Processor::convertToObject(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Processor.php",
+     "line": 59
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Processor::convertArrayToObjects(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Processor.php",
+     "line": 79
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Property::__construct(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Property.php",
+     "line": 26
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\SelectorNode::__construct(): Implicitly marking parameter $pseudoElement as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/SelectorNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Parser\\Parser::__construct(): Implicitly marking parameter $tokenizer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Parser/Parser.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\XPath\\Translator::__construct(): Implicitly marking parameter $parser as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/XPath/Translator.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Processor::convertToObject(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Processor.php",
+     "line": 59
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Processor::convertArrayToObjects(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Processor.php",
+     "line": 79
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Property::__construct(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Property.php",
+     "line": 26
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $namespace as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\ElementNode::__construct(): Implicitly marking parameter $element as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/ElementNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Node\\SelectorNode::__construct(): Implicitly marking parameter $pseudoElement as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Node/SelectorNode.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\Parser\\Parser::__construct(): Implicitly marking parameter $tokenizer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/Parser/Parser.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\Symfony\\Component\\CssSelector\\XPath\\Translator::__construct(): Implicitly marking parameter $parser as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/symfony/css-selector/XPath/Translator.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Processor::convertToObject(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Processor.php",
+     "line": 59
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Processor::convertArrayToObjects(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Processor.php",
+     "line": 79
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPForms\\Vendor\\TijsVerkoyen\\CssToInlineStyles\\Css\\Property\\Property::__construct(): Implicitly marking parameter $specificity as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor_prefixed/tijsverkoyen/css-to-inline-styles/src/Css/Property/Property.php",
+     "line": 26
+    }
+   ]
+  }
+ }
+}

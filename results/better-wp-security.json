@@ -1,0 +1,1755 @@
+{
+ "plugin": "better-wp-security",
+ "name": "Kadence Security",
+ "version": "10.0.10",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 16,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 21,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::is_conditional_setting_active(): Implicitly marking parameter $settings as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 162,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Modules::load_module_file(): Implicitly marking parameter $process as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules.php",
+     "line": 731,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib::equal_sets(): Implicitly marking parameter $cmp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib.php",
+     "line": 2282,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::persist_ban_from_lockout(): Implicitly marking parameter $actor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 770,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::blacklist_ip(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 1128,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Lockout/Lockout::__construct(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/lockout/class-lockout.php",
+     "line": 49,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Validator::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/validator.php",
+     "line": 34,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::resolve(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 96,
+     "seen_on": [
+      "activation",
+      "rest api",
+      "new post",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::updated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 113,
+     "seen_on": [
+      "activation",
+      "rest api",
+      "new post",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::deactivated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 124,
+     "seen_on": [
+      "activation",
+      "rest api",
+      "new post",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::deleted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 135,
+     "seen_on": [
+      "activation",
+      "rest api",
+      "new post",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::muted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 146,
+     "seen_on": [
+      "activation",
+      "rest api",
+      "new post",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/REST/Issues::prepare_item_for_response(): Implicitly marking parameter $scan as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/REST/Issues.php",
+     "line": 247,
+     "seen_on": [
+      "rest api",
+      "new post",
+      "own: itsec",
+      "own: itsec-go-pro"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Ban_Hosts/Multi_Repository::get_bans(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 37,
+     "seen_on": [
+      "rest api",
+      "new post",
+      "own: itsec",
+      "own: itsec-go-pro"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Ban_Hosts/Multi_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 229,
+     "seen_on": [
+      "rest api",
+      "new post",
+      "own: itsec",
+      "own: itsec-go-pro"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Site_Types/Controller::__construct(): Implicitly marking parameter $selected_site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Controller.php",
+     "line": 19,
+     "seen_on": [
+      "own: itsec"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Site_Types/Templated_Question::__construct(): Implicitly marking parameter $site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Templated_Question.php",
+     "line": 15,
+     "seen_on": [
+      "own: itsec"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Two_Factor::send_setup_reminder(): Implicitly marking parameter $requester as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/two-factor/class-itsec-two-factor.php",
+     "line": 822,
+     "seen_on": [
+      "own: itsec",
+      "own: itsec-go-pro"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Exception\\WP_Error::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/Exception/WP_Error.php",
+     "line": 10
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib::equal_sets(): Implicitly marking parameter $cmp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib.php",
+     "line": 2282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Admin_Notice_Action_Link::for_route(): Implicitly marking parameter $callback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/admin-notices/actions/class-itsec-admin-notice-action-link.php",
+     "line": 46
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Cursor::__construct(): Implicitly marking parameter $last_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Cursor.php",
+     "line": 23
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Filters::with_created_after(): Implicitly marking parameter $created_after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Filters.php",
+     "line": 205
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Filters::with_created_before(): Implicitly marking parameter $created_before as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Filters.php",
+     "line": 228
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository::get_bans(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 229
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository_Results::__construct(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository_Results.php",
+     "line": 19
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Persistable::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Persistable.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib_Admin_Notices::get_notices(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/class-itsec-lib-admin-notices.php",
+     "line": 44
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Lockout\\Lockout::__construct(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/lockout/class-lockout.php",
+     "line": 49
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::is_conditional_setting_active(): Implicitly marking parameter $settings as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 162
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Answer_Handler::substitute_canonical_user_group(): Implicitly marking parameter $user_group as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Answer_Handler.php",
+     "line": 188
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Controller::__construct(): Implicitly marking parameter $selected_site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Controller.php",
+     "line": 19
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Templated_Question::__construct(): Implicitly marking parameter $site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Templated_Question.php",
+     "line": 15
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Validator::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/validator.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::persist_ban_from_lockout(): Implicitly marking parameter $actor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 770
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::blacklist_ip(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 1128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Modules::load_module_file(): Implicitly marking parameter $process as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules.php",
+     "line": 731
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Ban.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Ban.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Database_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Database_Repository.php",
+     "line": 268
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $chunk_scanner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $comparator as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $package_factory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::resolve(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 96
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::updated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::deactivated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 124
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::deleted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 135
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::muted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\REST\\Issues::prepare_item_for_response(): Implicitly marking parameter $scan as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/REST/Issues.php",
+     "line": 247
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $pid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/api.php",
+     "line": 285
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $body as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/api.php",
+     "line": 285
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_Util::generate_scan_auth_token(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/util.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_Util::authenticate_vulnerability_link(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/util.php",
+     "line": 200
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Two_Factor::send_setup_reminder(): Implicitly marking parameter $requester as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/two-factor/class-itsec-two-factor.php",
+     "line": 822
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\User_Groups\\Match_Target::__construct(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/user-groups/Match/Match_Target.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Strauss\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-prod/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Strauss\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-prod/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 16,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 21,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::is_conditional_setting_active(): Implicitly marking parameter $settings as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 162,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Modules::load_module_file(): Implicitly marking parameter $process as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules.php",
+     "line": 731,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib::equal_sets(): Implicitly marking parameter $cmp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib.php",
+     "line": 2282,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Method SplObjectStorage::attach() is deprecated since 8.5, use method SplObjectStorage::offsetSet() instead",
+     "file": "vendor-prod/pimple/pimple/src/Pimple/Container.php",
+     "line": 177,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::persist_ban_from_lockout(): Implicitly marking parameter $actor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 770,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::blacklist_ip(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 1128,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Lockout/Lockout::__construct(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/lockout/class-lockout.php",
+     "line": 49,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "core/modules/global/settings.php",
+     "line": 47,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Validator::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/validator.php",
+     "line": 34,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::resolve(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 96,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::updated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 113,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::deactivated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 124,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::deleted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 135,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::muted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 146,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/REST/Issues::prepare_item_for_response(): Implicitly marking parameter $scan as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/REST/Issues.php",
+     "line": 247,
+     "seen_on": [
+      "rest api",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Ban_Hosts/Multi_Repository::get_bans(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 37,
+     "seen_on": [
+      "rest api",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Ban_Hosts/Multi_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 229,
+     "seen_on": [
+      "rest api",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Site_Types/Controller::__construct(): Implicitly marking parameter $selected_site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Controller.php",
+     "line": 19,
+     "seen_on": [
+      "own: itsec"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "core/lib.php",
+     "line": 1509,
+     "seen_on": [
+      "own: itsec"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Site_Types/Templated_Question::__construct(): Implicitly marking parameter $site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Templated_Question.php",
+     "line": 15,
+     "seen_on": [
+      "own: itsec"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Two_Factor::send_setup_reminder(): Implicitly marking parameter $requester as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/two-factor/class-itsec-two-factor.php",
+     "line": 822,
+     "seen_on": [
+      "own: itsec",
+      "own: itsec-go-pro"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Exception\\WP_Error::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/Exception/WP_Error.php",
+     "line": 10
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib::equal_sets(): Implicitly marking parameter $cmp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib.php",
+     "line": 2282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Admin_Notice_Action_Link::for_route(): Implicitly marking parameter $callback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/admin-notices/actions/class-itsec-admin-notice-action-link.php",
+     "line": 46
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Cursor::__construct(): Implicitly marking parameter $last_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Cursor.php",
+     "line": 23
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Filters::with_created_after(): Implicitly marking parameter $created_after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Filters.php",
+     "line": 205
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Filters::with_created_before(): Implicitly marking parameter $created_before as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Filters.php",
+     "line": 228
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository::get_bans(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 229
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository_Results::__construct(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository_Results.php",
+     "line": 19
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Persistable::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Persistable.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib_Admin_Notices::get_notices(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/class-itsec-lib-admin-notices.php",
+     "line": 44
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Lockout\\Lockout::__construct(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/lockout/class-lockout.php",
+     "line": 49
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::is_conditional_setting_active(): Implicitly marking parameter $settings as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 162
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Answer_Handler::substitute_canonical_user_group(): Implicitly marking parameter $user_group as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Answer_Handler.php",
+     "line": 188
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Controller::__construct(): Implicitly marking parameter $selected_site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Controller.php",
+     "line": 19
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Templated_Question::__construct(): Implicitly marking parameter $site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Templated_Question.php",
+     "line": 15
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Validator::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/validator.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::persist_ban_from_lockout(): Implicitly marking parameter $actor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 770
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::blacklist_ip(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 1128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Modules::load_module_file(): Implicitly marking parameter $process as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules.php",
+     "line": 731
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Ban.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Ban.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Database_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Database_Repository.php",
+     "line": 268
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $chunk_scanner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 69
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $comparator as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $package_factory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 71
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 72
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "core/modules/global/settings.php",
+     "line": 47
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "core/modules/network-brute-force/utilities.php",
+     "line": 122
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::resolve(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 96
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::updated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::deactivated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 124
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::deleted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 135
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::muted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\REST\\Issues::prepare_item_for_response(): Implicitly marking parameter $scan as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/REST/Issues.php",
+     "line": 247
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $body as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/api.php",
+     "line": 290
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $pid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/api.php",
+     "line": 291
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_Util::generate_scan_auth_token(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/util.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_Util::authenticate_vulnerability_link(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/util.php",
+     "line": 200
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Two_Factor::send_setup_reminder(): Implicitly marking parameter $requester as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/two-factor/class-itsec-two-factor.php",
+     "line": 822
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\User_Groups\\Match_Target::__construct(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/user-groups/Match/Match_Target.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Strauss\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-prod/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Strauss\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-prod/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 16,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 21,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::is_conditional_setting_active(): Implicitly marking parameter $settings as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 162,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Modules::load_module_file(): Implicitly marking parameter $process as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules.php",
+     "line": 731,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib::equal_sets(): Implicitly marking parameter $cmp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib.php",
+     "line": 2282,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Method SplObjectStorage::attach() is deprecated since 8.5, use method SplObjectStorage::offsetSet() instead",
+     "file": "vendor-prod/pimple/pimple/src/Pimple/Container.php",
+     "line": 177,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: itsec",
+      "own: itsec-go-pro",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::persist_ban_from_lockout(): Implicitly marking parameter $actor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 770,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::blacklist_ip(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 1128,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Lockout/Lockout::__construct(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/lockout/class-lockout.php",
+     "line": 49,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "core/modules/global/settings.php",
+     "line": 47,
+     "seen_on": [
+      "activation",
+      "home",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Validator::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/validator.php",
+     "line": 34,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::resolve(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 96,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::updated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 113,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::deactivated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 124,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::deleted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 135,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/Vulnerability::muted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 146,
+     "seen_on": [
+      "activation",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Site_Scanner/REST/Issues::prepare_item_for_response(): Implicitly marking parameter $scan as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/REST/Issues.php",
+     "line": 247,
+     "seen_on": [
+      "rest api",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Ban_Hosts/Multi_Repository::get_bans(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 37,
+     "seen_on": [
+      "rest api",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Ban_Hosts/Multi_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 229,
+     "seen_on": [
+      "rest api",
+      "new post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Site_Types/Controller::__construct(): Implicitly marking parameter $selected_site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Controller.php",
+     "line": 19,
+     "seen_on": [
+      "own: itsec"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "core/lib.php",
+     "line": 1509,
+     "seen_on": [
+      "own: itsec"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity/Lib/Site_Types/Templated_Question::__construct(): Implicitly marking parameter $site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Templated_Question.php",
+     "line": 15,
+     "seen_on": [
+      "own: itsec"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "core/modules/two-factor/providers/class.two-factor-email.php",
+     "line": 48,
+     "seen_on": [
+      "own: itsec",
+      "own: itsec-go-pro"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "core/modules/two-factor/providers/class.two-factor-backup-codes.php",
+     "line": 53,
+     "seen_on": [
+      "own: itsec",
+      "own: itsec-go-pro"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Two_Factor::send_setup_reminder(): Implicitly marking parameter $requester as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/two-factor/class-itsec-two-factor.php",
+     "line": 822,
+     "seen_on": [
+      "own: itsec",
+      "own: itsec-go-pro"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Exception\\WP_Error::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/Exception/WP_Error.php",
+     "line": 10
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib::equal_sets(): Implicitly marking parameter $cmp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib.php",
+     "line": 2282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Admin_Notice_Action_Link::for_route(): Implicitly marking parameter $callback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/admin-notices/actions/class-itsec-admin-notice-action-link.php",
+     "line": 46
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Cursor::__construct(): Implicitly marking parameter $last_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Cursor.php",
+     "line": 23
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Filters::with_created_after(): Implicitly marking parameter $created_after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Filters.php",
+     "line": 205
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Filters::with_created_before(): Implicitly marking parameter $created_before as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Filters.php",
+     "line": 228
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository::get_bans(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository.php",
+     "line": 229
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Multi_Repository_Results::__construct(): Implicitly marking parameter $cursor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Multi_Repository_Results.php",
+     "line": 19
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Hosts\\Persistable::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/ban-hosts/Persistable.php",
+     "line": 27
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lib_Admin_Notices::get_notices(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/class-itsec-lib-admin-notices.php",
+     "line": 44
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Lockout\\Lockout::__construct(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/lockout/class-lockout.php",
+     "line": 49
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Settings::is_conditional_setting_active(): Implicitly marking parameter $settings as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/settings.php",
+     "line": 162
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Answer_Handler::substitute_canonical_user_group(): Implicitly marking parameter $user_group as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Answer_Handler.php",
+     "line": 188
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Controller::__construct(): Implicitly marking parameter $selected_site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Controller.php",
+     "line": 19
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Lib\\Site_Types\\Templated_Question::__construct(): Implicitly marking parameter $site_type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/site-types/Templated_Question.php",
+     "line": 15
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Validator::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lib/validator.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::persist_ban_from_lockout(): Implicitly marking parameter $actor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 770
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Lockout::blacklist_ip(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/lockout.php",
+     "line": 1128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Modules::load_module_file(): Implicitly marking parameter $process as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules.php",
+     "line": 731
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Ban.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Ban::__construct(): Implicitly marking parameter $created_at as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Ban.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Ban_Users\\Database_Repository::fill(): Implicitly marking parameter $ban as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/ban-users/Database_Repository.php",
+     "line": 268
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $chunk_scanner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 69
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $comparator as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $package_factory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 71
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_File_Change_Scanner::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/file-change/scanner.php",
+     "line": 72
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "core/modules/global/settings.php",
+     "line": 47
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "core/modules/network-brute-force/utilities.php",
+     "line": 122
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::resolve(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 96
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::updated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::deactivated(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 124
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::deleted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 135
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\Vulnerability::muted(): Implicitly marking parameter $by as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/Model/Vulnerability.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Site_Scanner\\REST\\Issues::prepare_item_for_response(): Implicitly marking parameter $scan as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/REST/Issues.php",
+     "line": 247
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $body as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/api.php",
+     "line": 290
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_API::make_request(): Implicitly marking parameter $pid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/api.php",
+     "line": 291
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_Util::generate_scan_auth_token(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/util.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Site_Scanner_Util::authenticate_vulnerability_link(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/site-scanner/util.php",
+     "line": 200
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ITSEC_Two_Factor::send_setup_reminder(): Implicitly marking parameter $requester as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/two-factor/class-itsec-two-factor.php",
+     "line": 822
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "core/modules/two-factor/providers/class.two-factor-backup-codes.php",
+     "line": 53
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "core/modules/two-factor/providers/class.two-factor-email.php",
+     "line": 48
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\User_Groups\\Match_Target::__construct(): Implicitly marking parameter $user as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "core/modules/user-groups/Match/Match_Target.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Strauss\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-prod/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "iThemesSecurity\\Strauss\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-prod/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    }
+   ]
+  }
+ }
+}

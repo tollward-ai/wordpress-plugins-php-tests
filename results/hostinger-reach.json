@@ -1,0 +1,103 @@
+{
+ "plugin": "hostinger-reach",
+ "name": "Hostinger Reach",
+ "version": "1.8.16",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $file as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 125
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $icon as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 125
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $folder as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 125
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Surveys\\SurveyManager::addSurvey(): Implicitly marking parameter $review_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/hostinger/hostinger-wp-surveys/src/SurveyManager.php",
+     "line": 392
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $folder as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $file as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 129
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $icon as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 135
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Surveys\\SurveyManager::addSurvey(): Implicitly marking parameter $review_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/hostinger/hostinger-wp-surveys/src/SurveyManager.php",
+     "line": 392
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $folder as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $file as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 129
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Reach\\Dto\\PluginData::__construct(): Implicitly marking parameter $icon as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/Dto/PluginData.php",
+     "line": 135
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hostinger\\Surveys\\SurveyManager::addSurvey(): Implicitly marking parameter $review_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/hostinger/hostinger-wp-surveys/src/SurveyManager.php",
+     "line": 392
+    }
+   ]
+  }
+ }
+}

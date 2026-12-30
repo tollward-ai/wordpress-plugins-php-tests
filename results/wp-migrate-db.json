@@ -1,0 +1,382 @@
+{
+ "plugin": "wp-migrate-db",
+ "name": "WP Migrate Lite",
+ "version": "2.7.12",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/DI/Container::__construct(): Implicitly marking parameter $wrapperContainer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Container.php",
+     "line": 70,
+     "seen_on": [
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: wp-migrate-db",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/Invoker/Invoker::__construct(): Implicitly marking parameter $parameterResolver as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33,
+     "seen_on": [
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: wp-migrate-db",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/Invoker/Invoker::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33,
+     "seen_on": [
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: wp-migrate-db",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Invoker\\Invoker::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Invoker\\Invoker::__construct(): Implicitly marking parameter $parameterResolver as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Container::__construct(): Implicitly marking parameter $wrapperContainer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Container.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Resolver\\ParameterResolver::resolveParameters(): Implicitly marking parameter $method as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Resolver/ParameterResolver.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Resolver\\ParameterResolver::resolveParameters(): Implicitly marking parameter $definition as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Resolver/ParameterResolver.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Source\\CachedDefinitionSource::saveToCache(): Implicitly marking parameter $definition as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Source/CachedDefinitionSource.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Loader\\Loader::__construct(): Implicitly marking parameter $whitelist as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Loader/Loader.php",
+     "line": 23
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Loader\\Loader::resolveNestedVariables(): Implicitly marking parameter $value as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Loader/Loader.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::__construct(): Implicitly marking parameter $writers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::__construct(): Implicitly marking parameter $readers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::withReaders(): Implicitly marking parameter $readers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::withWriters(): Implicitly marking parameter $writers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 73
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Store\\StoreBuilder::__construct(): Implicitly marking parameter $names as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Store/StoreBuilder.php",
+     "line": 35
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/DI/Container::__construct(): Implicitly marking parameter $wrapperContainer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Container.php",
+     "line": 70,
+     "seen_on": [
+      "dashboard",
+      "own: wp-migrate-db"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/Invoker/Invoker::__construct(): Implicitly marking parameter $parameterResolver as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33,
+     "seen_on": [
+      "dashboard",
+      "own: wp-migrate-db"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/Invoker/Invoker::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33,
+     "seen_on": [
+      "dashboard",
+      "own: wp-migrate-db"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Invoker\\Invoker::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Invoker\\Invoker::__construct(): Implicitly marking parameter $parameterResolver as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Container::__construct(): Implicitly marking parameter $wrapperContainer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Container.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Resolver\\ParameterResolver::resolveParameters(): Implicitly marking parameter $method as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Resolver/ParameterResolver.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Resolver\\ParameterResolver::resolveParameters(): Implicitly marking parameter $definition as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Resolver/ParameterResolver.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Source\\CachedDefinitionSource::saveToCache(): Implicitly marking parameter $definition as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Source/CachedDefinitionSource.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Loader\\Loader::__construct(): Implicitly marking parameter $whitelist as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Loader/Loader.php",
+     "line": 23
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Loader\\Loader::resolveNestedVariables(): Implicitly marking parameter $value as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Loader/Loader.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::__construct(): Implicitly marking parameter $writers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::__construct(): Implicitly marking parameter $readers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::withReaders(): Implicitly marking parameter $readers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::withWriters(): Implicitly marking parameter $writers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 73
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Store\\StoreBuilder::__construct(): Implicitly marking parameter $names as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Store/StoreBuilder.php",
+     "line": 35
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/DI/Container::__construct(): Implicitly marking parameter $wrapperContainer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Container.php",
+     "line": 70,
+     "seen_on": [
+      "dashboard",
+      "settings",
+      "own: wp-migrate-db"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/Invoker/Invoker::__construct(): Implicitly marking parameter $parameterResolver as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33,
+     "seen_on": [
+      "dashboard",
+      "settings",
+      "own: wp-migrate-db"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains/WPMDB/Container/Invoker/Invoker::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33,
+     "seen_on": [
+      "dashboard",
+      "settings",
+      "own: wp-migrate-db"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Invoker\\Invoker::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Invoker\\Invoker::__construct(): Implicitly marking parameter $parameterResolver as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/invoker/src/Invoker.php",
+     "line": 33
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Container::__construct(): Implicitly marking parameter $wrapperContainer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Container.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Resolver\\ParameterResolver::resolveParameters(): Implicitly marking parameter $method as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Resolver/ParameterResolver.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Resolver\\ParameterResolver::resolveParameters(): Implicitly marking parameter $definition as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Resolver/ParameterResolver.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\DI\\Definition\\Source\\CachedDefinitionSource::saveToCache(): Implicitly marking parameter $definition as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/php-di/php-di/src/DI/Definition/Source/CachedDefinitionSource.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Loader\\Loader::__construct(): Implicitly marking parameter $whitelist as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Loader/Loader.php",
+     "line": 23
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Loader\\Loader::resolveNestedVariables(): Implicitly marking parameter $value as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Loader/Loader.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::__construct(): Implicitly marking parameter $writers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::__construct(): Implicitly marking parameter $readers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::withReaders(): Implicitly marking parameter $readers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Repository\\RepositoryBuilder::withWriters(): Implicitly marking parameter $writers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Repository/RepositoryBuilder.php",
+     "line": 73
+    },
+    {
+     "kind": "Deprecated",
+     "text": "DeliciousBrains\\WPMDB\\Container\\Dotenv\\Store\\StoreBuilder::__construct(): Implicitly marking parameter $names as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vlucas/phpdotenv/src/Store/StoreBuilder.php",
+     "line": 35
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3228 @@
+{
+ "plugin": "the-events-calendar",
+ "name": "The Events Calendar",
+ "version": "6.18.7.1",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 145,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 486,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 551,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 585,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 742,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 158,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 183,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 248,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 56,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 74,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 210,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 25,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 50,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 78,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Assets/Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Assets/Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Uplink/API/Client::validate_license(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/API/Client.php",
+     "line": 197,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: post-new.php?post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=post_tag&post_type=tribe_events",
+      "own: edit-tags.php?taxonomy=tribe_events_cat&post_type=tribe_even",
+      "own: edit.php?post_type=tribe_venue",
+      "own: edit.php?post_type=tribe_organizer",
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Installer/Button::render(): Implicitly marking parameter $button_label as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196,
+     "seen_on": [
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Installer/Button::render(): Implicitly marking parameter $redirect_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196,
+     "seen_on": [
+      "own: aggregator",
+      "own: edit.php?post_type=tec_calendar_embed",
+      "own: tec-events-settings",
+      "own: tec-events-help-hub",
+      "own: tec-troubleshooting",
+      "own: tribe-app-shop"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWK.php",
+     "line": 48
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWK.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWT.php",
+     "line": 183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWT.php",
+     "line": 183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 296
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 349
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 456
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 50
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 78
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 210
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 56
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 25
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 248
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 486
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 551
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 742
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\NestedParseError::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/NestedParseError.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Installer\\Button::render(): Implicitly marking parameter $button_label as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Installer\\Button::render(): Implicitly marking parameter $redirect_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Models\\Exceptions\\ReadOnlyPropertyException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/models/src/Models/Exceptions/ReadOnlyPropertyException.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\API\\Client::validate_license(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/API/Client.php",
+     "line": 197
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 481
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 501
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 14
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 145,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 486,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 551,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 585,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 742,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 158,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 183,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 248,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 56,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 74,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 210,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 25,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 50,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 78,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor.php",
+     "line": 36,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor/Compatibility/Classic_Editor.php",
+     "line": 299,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor/Compatibility/Classic_Editor.php",
+     "line": 322,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Assets/Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Assets/Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Repository.php",
+     "line": 649,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/iCalendar/Links/Link_Abstract.php",
+     "line": 178,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/iCalendar/Links/Link_Abstract.php",
+     "line": 197,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/View.php",
+     "line": 1672,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Events/Custom_Tables/V1/Migration/Reports/Site_Report.php",
+     "line": 77,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Events/Custom_Tables/V1/Migration/Reports/Site_Report.php",
+     "line": 78,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Aggregator/Tabs/Scheduled.php",
+     "line": 202,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Aggregator/Tabs/Scheduled.php",
+     "line": 206,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Event_Status/Compatibility/Filter_Bar/Detect.php",
+     "line": 36,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Uplink/API/Client::validate_license(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/API/Client.php",
+     "line": 197,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Query.php",
+     "line": 242,
+     "seen_on": [
+      "home",
+      "post",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: aggregator"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Installer/Button::render(): Implicitly marking parameter $button_label as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196,
+     "seen_on": [
+      "own: aggregator"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Installer/Button::render(): Implicitly marking parameter $redirect_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196,
+     "seen_on": [
+      "own: aggregator"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "src/admin-views/settings/tabs/general/general-maintenance.php",
+     "line": 41,
+     "seen_on": [
+      "own: tec-events-settings"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "src/admin-views/settings/tabs/general/general-maintenance.php",
+     "line": 59,
+     "seen_on": [
+      "own: tec-events-settings"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor/Compatibility/Classic_Editor.php",
+     "line": 299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor/Compatibility/Classic_Editor.php",
+     "line": 322
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Repository.php",
+     "line": 649
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 81
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWK.php",
+     "line": 48
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWK.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWT.php",
+     "line": 187
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWT.php",
+     "line": 188
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 296
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 349
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 456
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 50
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 78
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 210
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 56
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 25
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 248
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 486
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 551
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 742
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\NestedParseError::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/NestedParseError.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "common/vendor/vendor-prefixed/monolog/monolog/src/Monolog/Processor/GitProcessor.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "common/vendor/vendor-prefixed/monolog/monolog/src/Monolog/Processor/MercurialProcessor.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Installer\\Button::render(): Implicitly marking parameter $button_label as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Installer\\Button::render(): Implicitly marking parameter $redirect_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Models\\Exceptions\\ReadOnlyPropertyException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/models/src/Models/Exceptions/ReadOnlyPropertyException.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\API\\Client::validate_license(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/API/Client.php",
+     "line": 197
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 481
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 501
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 14
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Events/Custom_Tables/V1/Migration/Reports/Site_Report.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Events/Custom_Tables/V1/Migration/Reports/Site_Report.php",
+     "line": 78
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Aggregator/Tabs/Scheduled.php",
+     "line": 202
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Aggregator/Tabs/Scheduled.php",
+     "line": 206
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Event_Status/Compatibility/Filter_Bar/Detect.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Integrations/WPML/Permalinks.php",
+     "line": 71
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Integrations/WPML/Permalinks.php",
+     "line": 72
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Query.php",
+     "line": 242
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/View.php",
+     "line": 1672
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/iCalendar/Links/Link_Abstract.php",
+     "line": 178
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/iCalendar/Links/Link_Abstract.php",
+     "line": 197
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 145,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 486,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 551,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 585,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 742,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 158,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 183,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 248,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 56,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 74,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 210,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 25,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 50,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/lucatume/DI52/Builders/CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 78,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor.php",
+     "line": 36,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor/Compatibility/Classic_Editor.php",
+     "line": 299,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor/Compatibility/Classic_Editor.php",
+     "line": 322,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "common/vendor/phpqrcode/qrinput.php",
+     "line": 50,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "common/vendor/phpqrcode/qrinput.php",
+     "line": 288,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "common/vendor/phpqrcode/qrencode.php",
+     "line": 82,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Assets/Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Assets/Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "common/src/Common/REST/Controller.php",
+     "line": 32,
+     "seen_on": [
+      "activation",
+      "home",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Repository.php",
+     "line": 649,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/iCalendar/Links/Link_Abstract.php",
+     "line": 178,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/iCalendar/Links/Link_Abstract.php",
+     "line": 197,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/View.php",
+     "line": 1672,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Events/Custom_Tables/V1/Migration/Reports/Site_Report.php",
+     "line": 77,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Events/Custom_Tables/V1/Migration/Reports/Site_Report.php",
+     "line": 78,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Aggregator/Tabs/Scheduled.php",
+     "line": 202,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Aggregator/Tabs/Scheduled.php",
+     "line": 206,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Event_Status/Compatibility/Filter_Bar/Detect.php",
+     "line": 36,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Uplink/API/Client::validate_license(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/API/Client.php",
+     "line": 197,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=tribe_events",
+      "own: aggregator",
+      "own: tec-events-help-hub",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Query.php",
+     "line": 242,
+     "seen_on": [
+      "home",
+      "post",
+      "dashboard",
+      "plugins",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: aggregator",
+      "own: tec-events-help-hub"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Installer/Button::render(): Implicitly marking parameter $button_label as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196,
+     "seen_on": [
+      "own: aggregator",
+      "own: tec-events-help-hub"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC/Common/StellarWP/Installer/Button::render(): Implicitly marking parameter $redirect_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196,
+     "seen_on": [
+      "own: aggregator",
+      "own: tec-events-help-hub"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "src/admin-views/settings/tabs/general/general-maintenance.php",
+     "line": 41,
+     "seen_on": [
+      "own: tec-events-settings"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "src/admin-views/settings/tabs/general/general-maintenance.php",
+     "line": 59,
+     "seen_on": [
+      "own: tec-events-settings"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "common/src/Common/REST/Controller.php",
+     "line": 32
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor/Compatibility/Classic_Editor.php",
+     "line": 299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Editor/Compatibility/Classic_Editor.php",
+     "line": 322
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "common/src/Tribe/Repository.php",
+     "line": 649
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "common/vendor/phpqrcode/qrencode.php",
+     "line": 82
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "common/vendor/phpqrcode/qrinput.php",
+     "line": 50
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "common/vendor/phpqrcode/qrinput.php",
+     "line": 288
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 81
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWK.php",
+     "line": 48
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWK.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWT.php",
+     "line": 187
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/firebase/php-jwt/src/JWT.php",
+     "line": 188
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 296
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 349
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\App::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 456
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 50
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 78
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 210
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 56
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 25
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Builders\\Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 248
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 486
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 551
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 742
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\lucatume\\DI52\\NestedParseError::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/lucatume/di52/src/NestedParseError.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "common/vendor/vendor-prefixed/monolog/monolog/src/Monolog/Processor/GitProcessor.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "common/vendor/vendor-prefixed/monolog/monolog/src/Monolog/Processor/MercurialProcessor.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $version as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Assets\\Assets::asset(): Implicitly marking parameter $plugin_path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/assets/src/Assets/Assets.php",
+     "line": 103
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Installer\\Button::render(): Implicitly marking parameter $button_label as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Installer\\Button::render(): Implicitly marking parameter $redirect_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/installer/src/Installer/Button.php",
+     "line": 196
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Models\\Exceptions\\ReadOnlyPropertyException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/models/src/Models/Exceptions/ReadOnlyPropertyException.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\API\\Client::validate_license(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/API/Client.php",
+     "line": 197
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 481
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 501
+    },
+    {
+     "kind": "Deprecated",
+     "text": "TEC\\Common\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "common/vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 14
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Events/Custom_Tables/V1/Migration/Reports/Site_Report.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Events/Custom_Tables/V1/Migration/Reports/Site_Report.php",
+     "line": 78
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Aggregator/Tabs/Scheduled.php",
+     "line": 202
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Aggregator/Tabs/Scheduled.php",
+     "line": 206
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Event_Status/Compatibility/Filter_Bar/Detect.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Integrations/WPML/Permalinks.php",
+     "line": 71
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/Tribe/Integrations/WPML/Permalinks.php",
+     "line": 72
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Query.php",
+     "line": 242
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/View.php",
+     "line": 1672
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/iCalendar/Links/Link_Abstract.php",
+     "line": 178
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (boolean) is deprecated, use the (bool) cast instead",
+     "file": "src/Tribe/Views/V2/iCalendar/Links/Link_Abstract.php",
+     "line": 197
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "plugin": "fluent-smtp",
+ "name": "FluentSMTP",
+ "version": "2.6.0",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWK.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWK.php",
+     "line": 87
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::decode(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWK.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWK.php",
+     "line": 87
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::decode(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "includes/libs/google-api-client/build/vendor/monolog/monolog/src/Monolog/Processor/GitProcessor.php",
+     "line": 60
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "includes/libs/google-api-client/build/vendor/monolog/monolog/src/Monolog/Processor/MercurialProcessor.php",
+     "line": 59
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "app/Services/Html2Text.php",
+     "line": 241
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $expiresAfter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\CachedKeySet::__construct(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/CachedKeySet.php",
+     "line": 76
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWK::parseKeySet(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWK.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWK::parseKey(): Implicitly marking parameter $defaultAlg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWK.php",
+     "line": 87
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::decode(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $head as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "FluentSmtpLib\\Firebase\\JWT\\JWT::encode(): Implicitly marking parameter $keyId as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/libs/google-api-client/build/vendor/firebase/php-jwt/src/JWT.php",
+     "line": 168
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using \"is\" as a class name is deprecated since 8.6",
+     "file": "includes/libs/google-api-client/build/vendor/guzzlehttp/promises/src/Is.php",
+     "line": 6
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "includes/libs/google-api-client/build/vendor/monolog/monolog/src/Monolog/Processor/GitProcessor.php",
+     "line": 60
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "includes/libs/google-api-client/build/vendor/monolog/monolog/src/Monolog/Processor/MercurialProcessor.php",
+     "line": 59
+    }
+   ]
+  }
+ }
+}

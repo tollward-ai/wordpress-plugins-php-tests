@@ -1,0 +1,28 @@
+{
+ "plugin": "all-in-one-wp-migration",
+ "name": "All-in-One WP Migration and Backup",
+ "version": "7.115",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 19,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 19,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 19,
+   "messages": [],
+   "in_code": []
+  }
+ }
+}

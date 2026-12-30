@@ -1,0 +1,67 @@
+{
+ "plugin": "stops-core-theme-and-plugin-updates",
+ "name": "Easy Updates Manager",
+ "version": "9.0.25",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/team-updraft/common-libs/src/updraft-rpc/class-udrpc.php",
+     "line": 647
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/team-updraft/common-libs/src/updraft-rpc/class-udrpc.php",
+     "line": 648
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/team-updraft/common-libs/src/updraft-rpc/class-udrpc.php",
+     "line": 647
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/team-updraft/common-libs/src/updraft-rpc/class-udrpc.php",
+     "line": 648
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/team-updraft/common-libs/src/updraft-rpc/class-udrpc.php",
+     "line": 647
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/team-updraft/common-libs/src/updraft-rpc/class-udrpc.php",
+     "line": 648
+    }
+   ]
+  }
+ }
+}

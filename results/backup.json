@@ -1,0 +1,745 @@
+{
+ "plugin": "backup",
+ "name": "JetBackup",
+ "version": "3.1.25.1.5",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 24,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\AsymmetricKey::validatePlugin(): Implicitly marking parameter $method as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/AsymmetricKey.php",
+     "line": 285
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\Formats\\Keys\\PKCS8::wrapPrivateKey(): Implicitly marking parameter $oid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/Formats/Keys/PKCS8.php",
+     "line": 509
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\Formats\\Keys\\PKCS8::wrapPublicKey(): Implicitly marking parameter $oid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/Formats/Keys/PKCS8.php",
+     "line": 613
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\SymmetricKey::setPoly1305Key(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/SymmetricKey.php",
+     "line": 617
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\EC::withContext(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/EC.php",
+     "line": 410
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\EC\\Formats\\Keys\\XML::query(): Implicitly marking parameter $error as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/EC/Formats/Keys/XML.php",
+     "line": 118
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getDNProp(): Implicitly marking parameter $dn as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 1644
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getDN(): Implicitly marking parameter $dn as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 1747
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::extensions(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3077
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::removeExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionsHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionsHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::setExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3204
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3244
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3244
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensions(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensions(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getAttribute(): Implicitly marking parameter $csr as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3324
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getAttributes(): Implicitly marking parameter $csr as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3362
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::revoke(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3630
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::listRevoked(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3685
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getRevokedCertificateExtension(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3727
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getRevokedCertificateExtensions(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3748
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Math\\BinaryField::base2ToBase256(): Implicitly marking parameter $size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Math/BinaryField.php",
+     "line": 165
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Math\\PrimeField\\Integer::__construct(): Implicitly marking parameter $num as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Math/PrimeField/Integer.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::put(): Implicitly marking parameter $progressCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::get(): Implicitly marking parameter $progressCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 2063
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::exec(): Implicitly marking parameter $callback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2529
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::read(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2836
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::write(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2895
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::reset(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2980
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::send_binary_packet(): Implicitly marking parameter $logged as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 3903
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Archive\\File\\BZFile::write(): Implicitly marking parameter $length as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Archive/File/BZFile.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Destination\\Vendors\\Box\\Client\\Client::commitUploadSession(): Implicitly marking parameter $parts as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Destination/Vendors/Box/Client/Client.php",
+     "line": 364
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Exception\\GzipException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Exception/GzipException.php",
+     "line": 12
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 24,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\AsymmetricKey::validatePlugin(): Implicitly marking parameter $method as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/AsymmetricKey.php",
+     "line": 285
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\Formats\\Keys\\PKCS8::wrapPrivateKey(): Implicitly marking parameter $oid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/Formats/Keys/PKCS8.php",
+     "line": 509
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\Formats\\Keys\\PKCS8::wrapPublicKey(): Implicitly marking parameter $oid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/Formats/Keys/PKCS8.php",
+     "line": 613
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\SymmetricKey::setPoly1305Key(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/SymmetricKey.php",
+     "line": 617
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\EC::withContext(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/EC.php",
+     "line": 410
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\EC\\Formats\\Keys\\XML::query(): Implicitly marking parameter $error as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/EC/Formats/Keys/XML.php",
+     "line": 118
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getDNProp(): Implicitly marking parameter $dn as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 1644
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getDN(): Implicitly marking parameter $dn as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 1747
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::extensions(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3077
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::removeExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionsHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionsHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::setExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3204
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3244
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3244
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensions(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensions(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getAttribute(): Implicitly marking parameter $csr as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3324
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getAttributes(): Implicitly marking parameter $csr as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3362
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::revoke(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3630
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::listRevoked(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3685
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getRevokedCertificateExtension(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3727
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getRevokedCertificateExtensions(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3748
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Math\\BinaryField::base2ToBase256(): Implicitly marking parameter $size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Math/BinaryField.php",
+     "line": 165
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Math\\PrimeField\\Integer::__construct(): Implicitly marking parameter $num as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Math/PrimeField/Integer.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::put(): Implicitly marking parameter $progressCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::get(): Implicitly marking parameter $progressCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 2063
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::exec(): Implicitly marking parameter $callback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2529
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::read(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2836
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::write(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2895
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::reset(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2980
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::send_binary_packet(): Implicitly marking parameter $logged as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 3903
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Archive\\File\\BZFile::write(): Implicitly marking parameter $length as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Archive/File/BZFile.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Destination\\Vendors\\Box\\Client\\Client::commitUploadSession(): Implicitly marking parameter $parts as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Destination/Vendors/Box/Client/Client.php",
+     "line": 364
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Exception\\GzipException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Exception/GzipException.php",
+     "line": 12
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/JetBackup/Export/Vendor/Vendor.php",
+     "line": 149
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 24,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\AsymmetricKey::validatePlugin(): Implicitly marking parameter $method as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/AsymmetricKey.php",
+     "line": 285
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\Formats\\Keys\\PKCS8::wrapPrivateKey(): Implicitly marking parameter $oid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/Formats/Keys/PKCS8.php",
+     "line": 509
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\Formats\\Keys\\PKCS8::wrapPublicKey(): Implicitly marking parameter $oid as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/Formats/Keys/PKCS8.php",
+     "line": 613
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\Common\\SymmetricKey::setPoly1305Key(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/Common/SymmetricKey.php",
+     "line": 617
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\EC::withContext(): Implicitly marking parameter $context as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/EC.php",
+     "line": 410
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Crypt\\EC\\Formats\\Keys\\XML::query(): Implicitly marking parameter $error as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Crypt/EC/Formats/Keys/XML.php",
+     "line": 118
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getDNProp(): Implicitly marking parameter $dn as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 1644
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getDN(): Implicitly marking parameter $dn as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 1747
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::extensions(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3077
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::removeExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionsHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensionsHelper(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3183
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::setExtensionHelper(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3204
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3244
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtension(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3244
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensions(): Implicitly marking parameter $cert as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getExtensions(): Implicitly marking parameter $path as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getAttribute(): Implicitly marking parameter $csr as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3324
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getAttributes(): Implicitly marking parameter $csr as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3362
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::revoke(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3630
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::listRevoked(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3685
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getRevokedCertificateExtension(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3727
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\File\\X509::getRevokedCertificateExtensions(): Implicitly marking parameter $crl as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/File/X509.php",
+     "line": 3748
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Math\\BinaryField::base2ToBase256(): Implicitly marking parameter $size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Math/BinaryField.php",
+     "line": 165
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Math\\PrimeField\\Integer::__construct(): Implicitly marking parameter $num as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Math/PrimeField/Integer.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $time as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::touch(): Implicitly marking parameter $atime as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::put(): Implicitly marking parameter $progressCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 1816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SFTP::get(): Implicitly marking parameter $progressCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SFTP.php",
+     "line": 2063
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::exec(): Implicitly marking parameter $callback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2529
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::read(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2836
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::write(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2895
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::reset(): Implicitly marking parameter $channel as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 2980
+    },
+    {
+     "kind": "Deprecated",
+     "text": "phpseclib3\\Net\\SSH2::send_binary_packet(): Implicitly marking parameter $logged as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/3rdparty/phpseclib3/Net/SSH2.php",
+     "line": 3903
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Archive\\File\\BZFile::write(): Implicitly marking parameter $length as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Archive/File/BZFile.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Destination\\Vendors\\Box\\Client\\Client::commitUploadSession(): Implicitly marking parameter $parts as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Destination/Vendors/Box/Client/Client.php",
+     "line": 364
+    },
+    {
+     "kind": "Deprecated",
+     "text": "JetBackup\\Exception\\GzipException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "src/JetBackup/Exception/GzipException.php",
+     "line": 12
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "src/JetBackup/Export/Vendor/Vendor.php",
+     "line": 149
+    }
+   ]
+  }
+ }
+}

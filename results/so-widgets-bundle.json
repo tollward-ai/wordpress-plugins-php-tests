@@ -1,0 +1,169 @@
+{
+ "plugin": "so-widgets-bundle",
+ "name": "SiteOrigin Widgets Bundle",
+ "version": "1.78.0",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "explode(): Passing null to parameter #2 ($string) of type string is deprecated",
+     "file": "base/inc/installer/inc/admin.php",
+     "line": 265,
+     "seen_on": [
+      "own: admin.php?page=siteorigin-installer"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockSetextHeader(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/Parsedown.php",
+     "line": 661
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockTable(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/Parsedown.php",
+     "line": 799
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockSetextHeader(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/installer/inc/Parsedown/Parsedown.php",
+     "line": 654
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockTable(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/installer/inc/Parsedown/Parsedown.php",
+     "line": 792
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Less_Exception_Chunk::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/lib/Less/Exception/Chunk.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Less_Exception_Parser::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/lib/Less/Exception/Parser.php",
+     "line": 39
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "explode(): Passing null to parameter #2 ($string) of type string is deprecated",
+     "file": "base/inc/installer/inc/admin.php",
+     "line": 265,
+     "seen_on": [
+      "own: admin.php?page=siteorigin-installer"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockSetextHeader(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/Parsedown.php",
+     "line": 661
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockTable(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/Parsedown.php",
+     "line": 799
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockSetextHeader(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/installer/inc/Parsedown/Parsedown.php",
+     "line": 654
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockTable(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/installer/inc/Parsedown/Parsedown.php",
+     "line": 792
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Less_Exception_Chunk::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/lib/Less/Exception/Chunk.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Less_Exception_Parser::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/lib/Less/Exception/Parser.php",
+     "line": 39
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "explode(): Passing null to parameter #2 ($string) of type string is deprecated",
+     "file": "base/inc/installer/inc/admin.php",
+     "line": 265,
+     "seen_on": [
+      "own: admin.php?page=siteorigin-installer"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockSetextHeader(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/Parsedown.php",
+     "line": 661
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockTable(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/Parsedown.php",
+     "line": 799
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockSetextHeader(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/installer/inc/Parsedown/Parsedown.php",
+     "line": 654
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Parsedown::blockTable(): Implicitly marking parameter $Block as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/installer/inc/Parsedown/Parsedown.php",
+     "line": 792
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Less_Exception_Chunk::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/lib/Less/Exception/Chunk.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Less_Exception_Parser::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "base/inc/lib/Less/Exception/Parser.php",
+     "line": 39
+    }
+   ]
+  }
+ }
+}

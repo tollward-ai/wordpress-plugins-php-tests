@@ -1,0 +1,175 @@
+{
+ "plugin": "sg-security",
+ "name": "Security Optimizer",
+ "version": "1.7.1",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 19,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $package as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $io as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $binaryInstaller as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/Installer.php",
+     "line": 136
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $filesystem as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/Installer.php",
+     "line": 136
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Sepia\\PoParser::__construct(): Implicitly marking parameter $handler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Sepia\\PoParser::parse(): Implicitly marking parameter $handle as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 118
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 707
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 19,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $package as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $io as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $filesystem as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/Installer.php",
+     "line": 140
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $binaryInstaller as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/Installer.php",
+     "line": 141
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Sepia\\PoParser::__construct(): Implicitly marking parameter $handler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Sepia\\PoParser::parse(): Implicitly marking parameter $handle as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 118
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 707
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 19,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $composer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $package as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\BaseInstaller::__construct(): Implicitly marking parameter $io as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/BaseInstaller.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $filesystem as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/Installer.php",
+     "line": 140
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Composer\\Installers\\Installer::__construct(): Implicitly marking parameter $binaryInstaller as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/composer/installers/src/Composer/Installers/Installer.php",
+     "line": 141
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Sepia\\PoParser::__construct(): Implicitly marking parameter $handler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Sepia\\PoParser::parse(): Implicitly marking parameter $handle as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 118
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/sepia/po-parser/src/Sepia/PoParser.php",
+     "line": 707
+    }
+   ]
+  }
+ }
+}

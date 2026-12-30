@@ -1,0 +1,312 @@
+{
+ "plugin": "coblocks",
+ "name": "Page Builder Gutenberg Blocks",
+ "version": "3.1.17",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector_all(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 202,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 214,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "GoDaddy/WordPress/Plugins/CoBlocks/Dependencies/GoDaddy/Styles/StylesLoader::setInstance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/Dependencies/GoDaddy/Styles/StylesLoader.php",
+     "line": 68,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "GoDaddy\\WordPress\\Plugins\\CoBlocks\\Dependencies\\GoDaddy\\Styles\\StylesLoader::setInstance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/Dependencies/GoDaddy/Styles/StylesLoader.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector_all(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 202
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 214
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector_all(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 202,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 214,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "GoDaddy/WordPress/Plugins/CoBlocks/Dependencies/GoDaddy/Styles/StylesLoader::setInstance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/Dependencies/GoDaddy/Styles/StylesLoader.php",
+     "line": 68,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "GoDaddy\\WordPress\\Plugins\\CoBlocks\\Dependencies\\GoDaddy\\Styles\\StylesLoader::setInstance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/Dependencies/GoDaddy/Styles/StylesLoader.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector_all(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 202
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 214
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "includes/class-coblocks-site-design.php",
+     "line": 80,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector_all(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 202,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 214,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "GoDaddy/WordPress/Plugins/CoBlocks/Dependencies/GoDaddy/Styles/StylesLoader::setInstance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/Dependencies/GoDaddy/Styles/StylesLoader.php",
+     "line": 68,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: edit.php?post_type=coblocks_pattern"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "GoDaddy\\WordPress\\Plugins\\CoBlocks\\Dependencies\\GoDaddy\\Styles\\StylesLoader::setInstance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/Dependencies/GoDaddy/Styles/StylesLoader.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector_all(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 202
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CoBlocks_Block_Migration::query_selector(): Implicitly marking parameter $context_node as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/block-migrate/class-coblocks-block-migration.php",
+     "line": 214
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "includes/class-coblocks-site-design.php",
+     "line": 80
+    }
+   ]
+  }
+ }
+}

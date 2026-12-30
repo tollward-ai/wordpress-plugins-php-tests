@@ -1,0 +1,42 @@
+{
+ "plugin": "wp-file-manager",
+ "name": "File Manager",
+ "version": "8.0.7",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "lib/php/elFinder.class.php",
+     "line": 4447
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "lib/php/elFinder.class.php",
+     "line": 4447
+    }
+   ]
+  }
+ }
+}

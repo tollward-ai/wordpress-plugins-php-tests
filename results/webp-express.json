@@ -1,0 +1,54 @@
+{
+ "plugin": "webp-express",
+ "name": "WebP Express",
+ "version": "0.25.20",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "vendor/rosell-dk/htaccess-capability-tester/src/SimpleHttpRequester.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "vendor/rosell-dk/htaccess-capability-tester/src/SimpleHttpRequester.php",
+     "line": 34
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "vendor/rosell-dk/htaccess-capability-tester/src/SimpleHttpRequester.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "vendor/rosell-dk/htaccess-capability-tester/src/SimpleHttpRequester.php",
+     "line": 34
+    }
+   ]
+  }
+ }
+}

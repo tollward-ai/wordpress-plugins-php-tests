@@ -1,0 +1,2599 @@
+{
+ "plugin": "post-smtp",
+ "name": "Post SMTP",
+ "version": "4.0.4",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 142
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 188
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 257
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 274
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CanceledAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_CanceledAction.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 795
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 860
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CronSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_CronSchedule.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Revoke::__construct(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Revoke.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Verify::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Verify.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Verify::__construct(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Verify.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::attachCredentials(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::attachCredentialsCache(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::attachCredentials(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::attachCredentialsCache(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Client::fetchAccessTokenWithAssertion(): Implicitly marking parameter $authHttp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Client.php",
+     "line": 246
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Client::authorize(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Client.php",
+     "line": 336
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::decodeHttpResponse(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::decodeBody(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 114
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::determineExpectedClass(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 122
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::isAltMedia(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Service\\Exception::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Service/Exception.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Task\\Composer::cleanup(): Implicitly marking parameter $filesystem as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Task/Composer.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/AccessToken.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/AccessToken.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 117
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 171
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 155
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 253
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 295
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 343
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 367
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\IAMCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/IAMCredentials.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ImpersonatedServiceAccountCredentials::getClientName(): Implicitly marking parameter $unusedHttpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ImpersonatedServiceAccountCredentials.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ImpersonatedServiceAccountCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ImpersonatedServiceAccountCredentials.php",
+     "line": 100
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\InsecureCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/InsecureCredentials.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 156
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 197
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 209
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 257
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 109
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\UserRefreshCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/UserRefreshCredentials.php",
+     "line": 94
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::makeHttpClient(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::makeHttpClient(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 179
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 64
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 163
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenInterface::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenInterface.php",
+     "line": 31
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\HttpHandler\\HttpClientCache::setHttpClient(): Implicitly marking parameter $client as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/HttpHandler/HttpClientCache.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\HttpHandler\\HttpHandlerFactory::build(): Implicitly marking parameter $client as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/HttpHandler/HttpHandlerFactory.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Iam::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Iam.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ScopedAccessTokenMiddleware::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ScopedAccessTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ScopedAccessTokenMiddleware::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ScopedAccessTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\OAuth2::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/OAuth2.php",
+     "line": 452
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\OAuth2::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/OAuth2.php",
+     "line": 1234
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ProjectIdProviderInterface::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ProjectIdProviderInterface.php",
+     "line": 31
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\SignBlobInterface::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/SignBlobInterface.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\UpdateMetadataInterface::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/UpdateMetadataInterface.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\FilterHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/FilterHandler.php",
+     "line": 127
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\FingersCrossedHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/FingersCrossedHandler.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\PHPConsoleHandler::__construct(): Implicitly marking parameter $connector as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/PHPConsoleHandler.php",
+     "line": 91
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\PHPConsoleHandler::initConnector(): Implicitly marking parameter $connector as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/PHPConsoleHandler.php",
+     "line": 108
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\SamplingHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/SamplingHandler.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\Slack\\SlackRecord::__construct(): Implicitly marking parameter $formatter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/Slack/SlackRecord.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Processor\\WebProcessor::__construct(): Implicitly marking parameter $extraFields as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Processor/WebProcessor.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\SignalHandler::handleSignal(): Implicitly marking parameter $siginfo as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/SignalHandler.php",
+     "line": 57
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 142
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 188
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 257
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 274
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CanceledAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_CanceledAction.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 795
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 860
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CronSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_CronSchedule.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Revoke::__construct(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Revoke.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Verify::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Verify.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Verify::__construct(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Verify.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::attachCredentials(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::attachCredentialsCache(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::attachCredentials(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::attachCredentialsCache(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Client::fetchAccessTokenWithAssertion(): Implicitly marking parameter $authHttp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Client.php",
+     "line": 246
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Client::authorize(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Client.php",
+     "line": 336
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::decodeHttpResponse(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::decodeBody(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 114
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::determineExpectedClass(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 122
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::isAltMedia(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Service\\Exception::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Service/Exception.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Task\\Composer::cleanup(): Implicitly marking parameter $filesystem as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Task/Composer.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/AccessToken.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/AccessToken.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 92
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 94
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 117
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 171
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 155
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 253
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 295
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 343
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 367
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\IAMCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/IAMCredentials.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ImpersonatedServiceAccountCredentials::getClientName(): Implicitly marking parameter $unusedHttpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ImpersonatedServiceAccountCredentials.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ImpersonatedServiceAccountCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ImpersonatedServiceAccountCredentials.php",
+     "line": 100
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\InsecureCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/InsecureCredentials.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 156
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 197
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 209
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 257
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 109
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\UserRefreshCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/UserRefreshCredentials.php",
+     "line": 94
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::makeHttpClient(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::makeHttpClient(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 179
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 64
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 163
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenInterface::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenInterface.php",
+     "line": 31
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\HttpHandler\\HttpClientCache::setHttpClient(): Implicitly marking parameter $client as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/HttpHandler/HttpClientCache.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\HttpHandler\\HttpHandlerFactory::build(): Implicitly marking parameter $client as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/HttpHandler/HttpHandlerFactory.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Iam::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Iam.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ScopedAccessTokenMiddleware::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ScopedAccessTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ScopedAccessTokenMiddleware::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ScopedAccessTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\OAuth2::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/OAuth2.php",
+     "line": 452
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\OAuth2::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/OAuth2.php",
+     "line": 1234
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ProjectIdProviderInterface::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ProjectIdProviderInterface.php",
+     "line": 31
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\SignBlobInterface::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/SignBlobInterface.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\UpdateMetadataInterface::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/UpdateMetadataInterface.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\FilterHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/FilterHandler.php",
+     "line": 127
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\FingersCrossedHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/FingersCrossedHandler.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\PHPConsoleHandler::__construct(): Implicitly marking parameter $connector as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/PHPConsoleHandler.php",
+     "line": 91
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\PHPConsoleHandler::initConnector(): Implicitly marking parameter $connector as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/PHPConsoleHandler.php",
+     "line": 108
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\SamplingHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/SamplingHandler.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\Slack\\SlackRecord::__construct(): Implicitly marking parameter $formatter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/Slack/SlackRecord.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Processor/GitProcessor.php",
+     "line": 46
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Processor/MercurialProcessor.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Processor\\WebProcessor::__construct(): Implicitly marking parameter $extraFields as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Processor/WebProcessor.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\SignalHandler::handleSignal(): Implicitly marking parameter $siginfo as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/SignalHandler.php",
+     "line": 57
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/bindings/tcpdf/qrcode.php",
+     "line": 659
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/bindings/tcpdf/qrcode.php",
+     "line": 667
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/bindings/tcpdf/qrcode.php",
+     "line": 670
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/phpqrcode.php",
+     "line": 1061
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/phpqrcode.php",
+     "line": 1299
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/phpqrcode.php",
+     "line": 2888
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/qrencode.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/qrinput.php",
+     "line": 48
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "Postman/Mobile/includes/phpqrcode/qrinput.php",
+     "line": 286
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 142
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 188
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 257
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 274
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CanceledAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_CanceledAction.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 795
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 860
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CronSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_CronSchedule.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor/woocommerce/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Revoke::__construct(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Revoke.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Verify::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Verify.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AccessToken\\Verify::__construct(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AccessToken/Verify.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::attachCredentials(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle5AuthHandler::attachCredentialsCache(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle5AuthHandler.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::attachCredentials(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\AuthHandler\\Guzzle6AuthHandler::attachCredentialsCache(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/AuthHandler/Guzzle6AuthHandler.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Client::fetchAccessTokenWithAssertion(): Implicitly marking parameter $authHttp as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Client.php",
+     "line": 246
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Client::authorize(): Implicitly marking parameter $http as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Client.php",
+     "line": 336
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::decodeHttpResponse(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::decodeBody(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 114
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::determineExpectedClass(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 122
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Http\\REST::isAltMedia(): Implicitly marking parameter $request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Http/REST.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Service\\Exception::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Service/Exception.php",
+     "line": 37
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Task\\Composer::cleanup(): Implicitly marking parameter $filesystem as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/apiclient/src/Task/Composer.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/AccessToken.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\AccessToken::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/AccessToken.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 92
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getSubscriber(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 94
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 119
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 191
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getProxyIdTokenMiddleware(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 212
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::getIdTokenCredentials(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 231
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ApplicationDefaultCredentials::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ApplicationDefaultCredentials.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 117
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\AppIdentityCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/AppIdentityCredentials.php",
+     "line": 171
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::__construct(): Implicitly marking parameter $iam as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 155
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 253
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 295
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 343
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\GCECredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/GCECredentials.php",
+     "line": 367
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\IAMCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/IAMCredentials.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ImpersonatedServiceAccountCredentials::getClientName(): Implicitly marking parameter $unusedHttpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ImpersonatedServiceAccountCredentials.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ImpersonatedServiceAccountCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ImpersonatedServiceAccountCredentials.php",
+     "line": 100
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\InsecureCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/InsecureCredentials.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 156
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 197
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 209
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountCredentials.php",
+     "line": 257
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 109
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\ServiceAccountJwtAccessCredentials::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/ServiceAccountJwtAccessCredentials.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Credentials\\UserRefreshCredentials::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Credentials/UserRefreshCredentials.php",
+     "line": 94
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::makeHttpClient(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::makeHttpClient(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 145
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\CredentialsLoader::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/CredentialsLoader.php",
+     "line": 179
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 64
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 146
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenCache::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenCache.php",
+     "line": 163
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\FetchAuthTokenInterface::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/FetchAuthTokenInterface.php",
+     "line": 31
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\GCECache::onGce(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/GCECache.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\HttpHandler\\HttpClientCache::setHttpClient(): Implicitly marking parameter $client as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/HttpHandler/HttpClientCache.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\HttpHandler\\HttpHandlerFactory::build(): Implicitly marking parameter $client as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/HttpHandler/HttpHandlerFactory.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Iam::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Iam.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\AuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/AuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $tokenCallback as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ProxyAuthTokenMiddleware::__construct(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ProxyAuthTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ScopedAccessTokenMiddleware::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ScopedAccessTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\Middleware\\ScopedAccessTokenMiddleware::__construct(): Implicitly marking parameter $cacheConfig as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/Middleware/ScopedAccessTokenMiddleware.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\OAuth2::fetchAuthToken(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/OAuth2.php",
+     "line": 452
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\OAuth2::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/OAuth2.php",
+     "line": 1234
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\ProjectIdProviderInterface::getProjectId(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/ProjectIdProviderInterface.php",
+     "line": 31
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\SignBlobInterface::getClientName(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/SignBlobInterface.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Google\\Auth\\UpdateMetadataInterface::updateMetadata(): Implicitly marking parameter $httpHandler as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/google/auth/src/UpdateMetadataInterface.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using \"is\" as a class name is deprecated since 8.6",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/guzzlehttp/promises/src/Is.php",
+     "line": 6
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\FilterHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/FilterHandler.php",
+     "line": 127
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\FingersCrossedHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/FingersCrossedHandler.php",
+     "line": 158
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\PHPConsoleHandler::__construct(): Implicitly marking parameter $connector as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/PHPConsoleHandler.php",
+     "line": 91
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\PHPConsoleHandler::initConnector(): Implicitly marking parameter $connector as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/PHPConsoleHandler.php",
+     "line": 108
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\SamplingHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/SamplingHandler.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Handler\\Slack\\SlackRecord::__construct(): Implicitly marking parameter $formatter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Handler/Slack/SlackRecord.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Processor/GitProcessor.php",
+     "line": 46
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Processor/MercurialProcessor.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\Processor\\WebProcessor::__construct(): Implicitly marking parameter $extraFields as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/Processor/WebProcessor.php",
+     "line": 36
+    },
+    {
+     "kind": "Deprecated",
+     "text": "PostSMTP\\Vendor\\Monolog\\SignalHandler::handleSignal(): Implicitly marking parameter $siginfo as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "Postman/Postman-Mail/libs/vendor_prefixed/monolog/monolog/src/Monolog/SignalHandler.php",
+     "line": 57
+    }
+   ]
+  }
+ }
+}

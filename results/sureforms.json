@@ -1,0 +1,3542 @@
+{
+ "plugin": "sureforms",
+ "name": "SureForms",
+ "version": "2.14.8",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 30,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 192,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 261,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 278,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 29,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 143,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 800,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 865,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 22,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu",
+      "own: action-scheduler",
+      "own: sureforms_forms",
+      "own: add-new-form",
+      "own: sureforms_entries",
+      "own: sureforms_payments",
+      "own: sureforms_quiz_entries",
+      "own: sureforms_survey_reports",
+      "own: sureforms_partial_entries",
+      "own: sureforms_form_settings",
+      "own: sureforms_learn",
+      "own: sureforms_smtp",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42,
+     "seen_on": [
+      "home",
+      "own: action-scheduler",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 192
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 261
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 278
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CanceledAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_CanceledAction.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 800
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 865
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CronSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_CronSchedule.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 30,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 192,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 261,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 278,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 29,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 143,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 800,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 865,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 22,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42,
+     "seen_on": [
+      "home",
+      "own: action-scheduler"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 192
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 261
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 278
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CanceledAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_CanceledAction.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 800
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 865
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CronSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_CronSchedule.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 30,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 192,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 261,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 278,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 29,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 143,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 800,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 865,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16,
+     "seen_on": [
+      "activation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 22,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sureforms_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42,
+     "seen_on": [
+      "home",
+      "own: action-scheduler"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 22
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueCleaner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueCleaner.php",
+     "line": 35
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $async_request as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/ActionScheduler_QueueRunner.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_WPCLI_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/WP_CLI/ActionScheduler_WPCLI_QueueRunner.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $monitor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $cleaner as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_QueueRunner::__construct(): Implicitly marking parameter $store as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_QueueRunner.php",
+     "line": 34
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Abstract_RecurringSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Abstract_RecurringSchedule.php",
+     "line": 42
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Logger::log_failed_fetch_action(): Implicitly marking parameter $exception as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Logger.php",
+     "line": 143
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 192
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 261
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Store::get_scheduled_date_string_local(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/abstracts/ActionScheduler_Store.php",
+     "line": 278
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Action::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_Action.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CanceledAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_CanceledAction.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullAction::__construct(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/actions/ActionScheduler_NullAction.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBLogger.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_unique_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 55
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 68
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::save_action_to_db(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 82
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 800
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_DBStore.php",
+     "line": 865
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::__construct(): Implicitly marking parameter $config as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 211
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_HybridStore::save_action(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_HybridStore.php",
+     "line": 241
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpCommentLogger::log(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpCommentLogger.php",
+     "line": 17
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::create_post_array(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 61
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::stake_claim(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 585
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_wpPostStore::claim_actions(): Implicitly marking parameter $before_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore.php",
+     "line": 634
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $scheduled_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_DBStoreMigrator::save_action(): Implicitly marking parameter $last_attempt_date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/migration/ActionScheduler_DBStoreMigrator.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_CronSchedule::__construct(): Implicitly marking parameter $first as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_CronSchedule.php",
+     "line": 26
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_NullSchedule::__construct(): Implicitly marking parameter $date as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_NullSchedule.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/classes/schedules/ActionScheduler_Schedule.php",
+     "line": 11
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/lib/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    }
+   ]
+  }
+ }
+}

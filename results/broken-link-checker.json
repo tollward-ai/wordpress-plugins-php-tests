@@ -1,0 +1,616 @@
+{
+ "plugin": "broken-link-checker",
+ "name": "Broken Link Checker",
+ "version": "2.4.15.3",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Router::direct_endpoint(): Implicitly marking parameter $action as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/class-router.php",
+     "line": 44
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Router::sanitize_params(): Implicitly marking parameter $scheme as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/class-router.php",
+     "line": 329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Full_Site_Handler::__construct(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-full-site-handler.php",
+     "line": 92
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Full_Site_Handler::process_instance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-full-site-handler.php",
+     "line": 364
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::__construct(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 65
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block(): Implicitly marking parameter $new_link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block_atts(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 129
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block_atts(): Implicitly marking parameter $new_link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 129
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::is_block(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::get_block_att_value_replacement(): Implicitly marking parameter $search_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 360
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::get_block_att_value_replacement(): Implicitly marking parameter $new_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 360
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_comment(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 738
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_postmeta(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 808
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_postmeta(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 808
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_usermeta(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 820
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_usermeta(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 820
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Unlink_Link::get_block_att_value_replacement(): Implicitly marking parameter $new_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-unlink-link.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Unlink_Link::get_block_att_value_replacement(): Implicitly marking parameter $search_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-unlink-link.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\Model::review_link(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-model.php",
+     "line": 255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\Model::review_link(): Implicitly marking parameter $token as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-model.php",
+     "line": 255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\View::review_box_markup(): Implicitly marking parameter $review_content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-view.php",
+     "line": 412
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::recipient_has_reviewed(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::flag_recipient_reviewed(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::get_recipient_by_key(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 88
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Router::direct_endpoint(): Implicitly marking parameter $action as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/class-router.php",
+     "line": 44
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Router::sanitize_params(): Implicitly marking parameter $scheme as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/class-router.php",
+     "line": 329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Full_Site_Handler::__construct(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-full-site-handler.php",
+     "line": 92
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Full_Site_Handler::process_instance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-full-site-handler.php",
+     "line": 364
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::__construct(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 65
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block(): Implicitly marking parameter $new_link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block_atts(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 129
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block_atts(): Implicitly marking parameter $new_link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 129
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::is_block(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::get_block_att_value_replacement(): Implicitly marking parameter $search_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 360
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::get_block_att_value_replacement(): Implicitly marking parameter $new_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 360
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_comment(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 738
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_postmeta(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 808
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_postmeta(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 808
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_usermeta(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 820
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_usermeta(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 820
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Unlink_Link::get_block_att_value_replacement(): Implicitly marking parameter $new_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-unlink-link.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Unlink_Link::get_block_att_value_replacement(): Implicitly marking parameter $search_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-unlink-link.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\Model::review_link(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-model.php",
+     "line": 255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\Model::review_link(): Implicitly marking parameter $token as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-model.php",
+     "line": 255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\View::review_box_markup(): Implicitly marking parameter $review_content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-view.php",
+     "line": 412
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::recipient_has_reviewed(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::flag_recipient_reviewed(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::get_recipient_by_key(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 88
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "legacy/idn/idna_convert.class.php",
+     "line": 102,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "new post",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: blc_dash"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "legacy/idn/idna_convert.class.php",
+     "line": 104,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "new post",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: blc_dash"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Router::direct_endpoint(): Implicitly marking parameter $action as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/class-router.php",
+     "line": 44
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Router::sanitize_params(): Implicitly marking parameter $scheme as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/class-router.php",
+     "line": 329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Full_Site_Handler::__construct(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-full-site-handler.php",
+     "line": 92
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Full_Site_Handler::process_instance(): Implicitly marking parameter $instance as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-full-site-handler.php",
+     "line": 364
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::__construct(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 65
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Handlers\\Origins_Handler::process_instance(): Implicitly marking parameter $post_url as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/handlers/class-origins-handler.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block(): Implicitly marking parameter $new_link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block_atts(): Implicitly marking parameter $link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 129
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::parse_block_atts(): Implicitly marking parameter $new_link as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 129
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::is_block(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::get_block_att_value_replacement(): Implicitly marking parameter $search_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 360
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Link_Processor::get_block_att_value_replacement(): Implicitly marking parameter $new_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-link-processor.php",
+     "line": 360
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_comment(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 738
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_postmeta(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 808
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_postmeta(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 808
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_usermeta(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 820
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_usermeta(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 820
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $meta_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $type as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Main::execute_in_meta_table(): Implicitly marking parameter $content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-main.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Unlink_Link::get_block_att_value_replacement(): Implicitly marking parameter $new_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-unlink-link.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Broken_Links_Actions\\Processors\\Unlink_Link::get_block_att_value_replacement(): Implicitly marking parameter $search_term as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/broken-links-actions/processors/class-unlink-link.php",
+     "line": 83
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\Model::review_link(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-model.php",
+     "line": 255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\Model::review_link(): Implicitly marking parameter $token as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-model.php",
+     "line": 255
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Emails\\Scan_Report\\View::review_box_markup(): Implicitly marking parameter $review_content as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/emails/scan-report/class-view.php",
+     "line": 412
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::recipient_has_reviewed(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::flag_recipient_reviewed(): Implicitly marking parameter $user_id as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 80
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPMUDEV_BLC\\App\\Users\\Recipients\\Model::get_recipient_by_key(): Implicitly marking parameter $key as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "app/users/recipients/class-model.php",
+     "line": 88
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "legacy/idn/idna_convert.class.php",
+     "line": 102
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "legacy/idn/idna_convert.class.php",
+     "line": 104
+    }
+   ]
+  }
+ }
+}

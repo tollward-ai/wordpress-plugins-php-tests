@@ -1,0 +1,67 @@
+{
+ "plugin": "jeg-elementor-kit",
+ "name": "Jeg Kit for Elementor",
+ "version": "3.3.8",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Jeg\\Element\\Divi\\Divi_Builder_Abstract::render(): Optional parameter $content declared before required parameter $render_slug is implicitly treated as a required parameter",
+     "file": "lib/jeg-element/includes/class/divi/class-divi-builder-abstract.php",
+     "line": 334
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Jeg\\Element\\Divi\\Divi_Builder_Abstract::shortcode_callback(): Optional parameter $content declared before required parameter $function_name is implicitly treated as a required parameter",
+     "file": "lib/jeg-element/includes/class/divi/class-divi-builder-abstract.php",
+     "line": 353
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Jeg\\Element\\Divi\\Divi_Builder_Abstract::render(): Optional parameter $content declared before required parameter $render_slug is implicitly treated as a required parameter",
+     "file": "lib/jeg-element/includes/class/divi/class-divi-builder-abstract.php",
+     "line": 334
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Jeg\\Element\\Divi\\Divi_Builder_Abstract::shortcode_callback(): Optional parameter $content declared before required parameter $function_name is implicitly treated as a required parameter",
+     "file": "lib/jeg-element/includes/class/divi/class-divi-builder-abstract.php",
+     "line": 353
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Jeg\\Element\\Divi\\Divi_Builder_Abstract::render(): Optional parameter $content declared before required parameter $render_slug is implicitly treated as a required parameter",
+     "file": "lib/jeg-element/includes/class/divi/class-divi-builder-abstract.php",
+     "line": 334
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Jeg\\Element\\Divi\\Divi_Builder_Abstract::shortcode_callback(): Optional parameter $content declared before required parameter $function_name is implicitly treated as a required parameter",
+     "file": "lib/jeg-element/includes/class/divi/class-divi-builder-abstract.php",
+     "line": 353
+    }
+   ]
+  }
+ }
+}

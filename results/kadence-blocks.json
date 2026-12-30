@@ -1,0 +1,560 @@
+{
+ "plugin": "kadence-blocks",
+ "name": "Kadence Blocks",
+ "version": "3.9.5",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 20,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Pipeline/Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-blocks",
+      "own: kadence-blocks-home",
+      "own: kadence-blocks-style-library",
+      "own: edit.php?post_type=kadence_form",
+      "own: edit.php?post_type=kadence_navigation",
+      "own: edit.php?post_type=kadence_header",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-blocks",
+      "own: kadence-blocks-home",
+      "own: kadence-blocks-style-library",
+      "own: edit.php?post_type=kadence_form",
+      "own: edit.php?post_type=kadence_navigation",
+      "own: edit.php?post_type=kadence_header",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 128,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-blocks",
+      "own: kadence-blocks-home",
+      "own: kadence-blocks-style-library",
+      "own: edit.php?post_type=kadence_form",
+      "own: edit.php?post_type=kadence_navigation",
+      "own: edit.php?post_type=kadence_header",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 400,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-blocks",
+      "own: kadence-blocks-home",
+      "own: kadence-blocks-style-library",
+      "own: edit.php?post_type=kadence_form",
+      "own: edit.php?post_type=kadence_navigation",
+      "own: edit.php?post_type=kadence_header",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 417,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-blocks",
+      "own: kadence-blocks-home",
+      "own: kadence-blocks-style-library",
+      "own: edit.php?post_type=kadence_form",
+      "own: edit.php?post_type=kadence_navigation",
+      "own: edit.php?post_type=kadence_header",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 400
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 417
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 14
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 20,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Pipeline/Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 128,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 400,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 417,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 400
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 417
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 14
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 20,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "includes/resources/Design_Tokens/Rest/V1/Contracts/Controller.php",
+     "line": 40,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Pipeline/Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 128,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 400,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceBlocks/StellarWP/Uplink/Resources/Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 417,
+     "seen_on": [
+      "home",
+      "post",
+      "feed",
+      "login",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "includes/resources/Design_Tokens/Schema/Vocabulary/Extensions.php",
+     "line": 43,
+     "seen_on": [
+      "home",
+      "post",
+      "dashboard",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "own: kadence-blocks"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "includes/resources/Design_Tokens/Rest/V1/Contracts/Controller.php",
+     "line": 40
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "includes/resources/Design_Tokens/Schema/Vocabulary/Extensions.php",
+     "line": 43
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\Your\\Namespace\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\Your\\Namespace\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/container-contract/examples/di52/Container.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 52
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 172
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 128
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 400
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 417
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceBlocks\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 14
+    }
+   ]
+  }
+ }
+}

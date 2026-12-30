@@ -1,0 +1,49 @@
+{
+ "plugin": "wp-rollback",
+ "name": "WP Rollback",
+ "version": "3.4.1",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WpRollback\\SharedCore\\Core\\Traits\\ControllerHelpers::exit(): Implicitly marking parameter $function as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/wp-rollback/shared-core/src/Core/Traits/ControllerHelpers.php",
+     "line": 31
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WpRollback\\SharedCore\\Core\\Traits\\ControllerHelpers::exit(): Implicitly marking parameter $function as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/wp-rollback/shared-core/src/Core/Traits/ControllerHelpers.php",
+     "line": 31
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "WpRollback\\SharedCore\\Core\\Traits\\ControllerHelpers::exit(): Implicitly marking parameter $function as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/wp-rollback/shared-core/src/Core/Traits/ControllerHelpers.php",
+     "line": 31
+    }
+   ]
+  }
+ }
+}

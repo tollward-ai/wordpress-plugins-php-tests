@@ -1,0 +1,67 @@
+{
+ "plugin": "wp-reset",
+ "name": "WP Reset",
+ "version": "2.08",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Parse error",
+     "text": "syntax error, unexpected token \"{\"",
+     "file": "libs/diff/Renderer/Html/Array.php",
+     "line": 153
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPR_Diff_SequenceMatcher::__construct(): Optional parameter $junkCallback declared before required parameter $options is implicitly treated as a required parameter",
+     "file": "libs/diff/SequenceMatcher.php",
+     "line": 87
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Parse error",
+     "text": "syntax error, unexpected token \"{\"",
+     "file": "libs/diff/Renderer/Html/Array.php",
+     "line": 153
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPR_Diff_SequenceMatcher::__construct(): Optional parameter $junkCallback declared before required parameter $options is implicitly treated as a required parameter",
+     "file": "libs/diff/SequenceMatcher.php",
+     "line": 87
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Parse error",
+     "text": "syntax error, unexpected token \"{\"",
+     "file": "libs/diff/Renderer/Html/Array.php",
+     "line": 153
+    },
+    {
+     "kind": "Deprecated",
+     "text": "WPR_Diff_SequenceMatcher::__construct(): Optional parameter $junkCallback declared before required parameter $options is implicitly treated as a required parameter",
+     "file": "libs/diff/SequenceMatcher.php",
+     "line": 87
+    }
+   ]
+  }
+ }
+}

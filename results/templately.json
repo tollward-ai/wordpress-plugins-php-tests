@@ -1,0 +1,41 @@
+{
+ "plugin": "templately",
+ "name": "Templately",
+ "version": "3.9.6",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 18,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 18,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 18,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "modules/mcp-server/Server/HttpTransport.php",
+     "line": 38
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "modules/wp-abilities-api/Adapters/McpAdapterBridge.php",
+     "line": 27
+    }
+   ]
+  }
+ }
+}

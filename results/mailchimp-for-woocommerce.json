@@ -1,0 +1,48 @@
+{
+ "plugin": "mailchimp-for-woocommerce",
+ "name": "Mailchimp for WooCommerce",
+ "version": "6.4",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "bootstrap.php",
+     "line": 271,
+     "seen_on": [
+      "own: mailchimp-woocommerce"
+     ]
+    }
+   ],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Using null as an array offset is deprecated, use an empty string instead",
+     "file": "bootstrap.php",
+     "line": 271,
+     "seen_on": [
+      "own: mailchimp-woocommerce"
+     ]
+    }
+   ],
+   "in_code": []
+  }
+ }
+}

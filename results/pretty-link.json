@@ -1,0 +1,63 @@
+{
+ "plugin": "pretty-link",
+ "name": "Pretty Links",
+ "version": "4.0.21",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "src/Rest/Router.php",
+     "line": 43,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "search",
+      "login",
+      "dashboard",
+      "settings",
+      "users",
+      "own: pretty-link",
+      "own: pretty-link-link-in-bio"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Calling is_a() with a string when $allow_string is false",
+     "file": "vendor-prefixed/caseproof/ground-level-support/Time.php",
+     "line": 373,
+     "seen_on": [
+      "home"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Declaring class constant called 'namespace' is deprecated",
+     "file": "src/Rest/Router.php",
+     "line": 43
+    }
+   ]
+  }
+ }
+}

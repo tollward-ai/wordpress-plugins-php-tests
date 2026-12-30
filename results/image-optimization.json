@@ -1,0 +1,192 @@
+{
+ "plugin": "image-optimization",
+ "name": "Image Optimizer",
+ "version": "1.7.9",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 16,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16,
+     "seen_on": [
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "own: elementor-home",
+      "own: admin.php?page=elementor-home",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21,
+     "seen_on": [
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "own: elementor-home",
+      "own: admin.php?page=elementor-home",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "ImageOptimization\\Modules\\Optimization\\Classes\\Bulk_Optimization\\Bulk_Optimization_Queue::set_bulk_token(): Implicitly marking parameter $batch_size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "modules/optimization/classes/bulk-optimization/bulk-optimization-queue.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ImageOptimization\\Modules\\Optimization\\Classes\\Bulk_Optimization\\Bulk_Optimization_Token_Manager::obtain_token(): Implicitly marking parameter $max_batch_size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "modules/optimization/classes/bulk-optimization/bulk-optimization-token-manager.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 16,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16,
+     "seen_on": [
+      "post",
+      "own: elementor-home"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21,
+     "seen_on": [
+      "post",
+      "own: elementor-home"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "ImageOptimization\\Modules\\Optimization\\Classes\\Bulk_Optimization\\Bulk_Optimization_Queue::set_bulk_token(): Implicitly marking parameter $batch_size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "modules/optimization/classes/bulk-optimization/bulk-optimization-queue.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ImageOptimization\\Modules\\Optimization\\Classes\\Bulk_Optimization\\Bulk_Optimization_Token_Manager::obtain_token(): Implicitly marking parameter $max_batch_size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "modules/optimization/classes/bulk-optimization/bulk-optimization-token-manager.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 16,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16,
+     "seen_on": [
+      "post"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21,
+     "seen_on": [
+      "post"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "ImageOptimization\\Modules\\Optimization\\Classes\\Bulk_Optimization\\Bulk_Optimization_Queue::set_bulk_token(): Implicitly marking parameter $batch_size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "modules/optimization/classes/bulk-optimization/bulk-optimization-queue.php",
+     "line": 113
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ImageOptimization\\Modules\\Optimization\\Classes\\Bulk_Optimization\\Bulk_Optimization_Token_Manager::obtain_token(): Implicitly marking parameter $max_batch_size as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "modules/optimization/classes/bulk-optimization/bulk-optimization-token-manager.php",
+     "line": 30
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_ActionFactory::get_stored_action(): Implicitly marking parameter $schedule as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/classes/ActionScheduler_ActionFactory.php",
+     "line": 21
+    },
+    {
+     "kind": "Deprecated",
+     "text": "ActionScheduler_Schedule_Deprecated::next(): Implicitly marking parameter $after as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/deprecated/ActionScheduler_Schedule_Deprecated.php",
+     "line": 16
+    },
+    {
+     "kind": "Deprecated",
+     "text": "CronExpression::factory(): Implicitly marking parameter $fieldFactory as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/woocommerce/action-scheduler/lib/cron-expression/CronExpression.php",
+     "line": 57
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "plugin": "nginx-helper",
+ "name": "Nginx Helper",
+ "version": "2.4.1",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\CompositeStreamConnection::__construct(): Implicitly marking parameter $protocol as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 5442
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Profile\\RedisProfile::setProcessor(): Implicitly marking parameter $processor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 5974
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\CommunicationException::__construct(): Implicitly marking parameter $innerException as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 7610
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createPipeline(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8286
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createTransaction(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createPubSub(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8361
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Cluster\\PredisStrategy::__construct(): Implicitly marking parameter $distributor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10227
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Cluster\\RedisStrategy::__construct(): Implicitly marking parameter $hashGenerator as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10292
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\RedisCluster::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10505
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\RedisCluster::askSlotsMap(): Implicitly marking parameter $connection as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10628
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\PredisCluster::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 11014
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\MasterSlaveReplication::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 11229
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $reader as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13452
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $serializer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13452
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\PubSub\\Consumer::__construct(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13908
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Transaction\\MultiExec::__construct(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 14230
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\CompositeStreamConnection::__construct(): Implicitly marking parameter $protocol as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 5444
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Profile\\RedisProfile::setProcessor(): Implicitly marking parameter $processor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 5974
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\CommunicationException::__construct(): Implicitly marking parameter $innerException as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 7614
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createPipeline(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8286
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createTransaction(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createPubSub(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8361
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Cluster\\PredisStrategy::__construct(): Implicitly marking parameter $distributor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10227
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Cluster\\RedisStrategy::__construct(): Implicitly marking parameter $hashGenerator as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10292
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\RedisCluster::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10507
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\RedisCluster::askSlotsMap(): Implicitly marking parameter $connection as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10628
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\PredisCluster::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 11014
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\MasterSlaveReplication::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 11229
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "admin/predis.php",
+     "line": 13136
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $serializer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13453
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $reader as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13454
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\PubSub\\Consumer::__construct(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13908
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Transaction\\MultiExec::__construct(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 14230
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\CompositeStreamConnection::__construct(): Implicitly marking parameter $protocol as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 5444
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Profile\\RedisProfile::setProcessor(): Implicitly marking parameter $processor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 5974
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\CommunicationException::__construct(): Implicitly marking parameter $innerException as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 7614
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createPipeline(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8286
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createTransaction(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8329
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Client::createPubSub(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 8361
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Cluster\\PredisStrategy::__construct(): Implicitly marking parameter $distributor as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10227
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Cluster\\RedisStrategy::__construct(): Implicitly marking parameter $hashGenerator as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10292
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\RedisCluster::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10507
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\RedisCluster::askSlotsMap(): Implicitly marking parameter $connection as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 10628
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\PredisCluster::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 11014
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Connection\\Aggregate\\MasterSlaveReplication::__construct(): Implicitly marking parameter $strategy as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 11229
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "admin/predis.php",
+     "line": 13136
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $serializer as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13453
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Protocol\\Text\\CompositeProtocolProcessor::__construct(): Implicitly marking parameter $reader as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13454
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\PubSub\\Consumer::__construct(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 13908
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Predis\\Transaction\\MultiExec::__construct(): Implicitly marking parameter $options as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "admin/predis.php",
+     "line": 14230
+    }
+   ]
+  }
+ }
+}

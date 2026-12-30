@@ -1,0 +1,83 @@
+{
+ "plugin": "ewww-image-optimizer",
+ "name": "EWWW Image Optimizer",
+ "version": "8.9.4",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 18,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 18,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 18,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/class-backup.php",
+     "line": 70,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: ewww-image-optimizer-bulk",
+      "own: ewww-image-optimizer-tools",
+      "own: ewww-image-optimizer-webp-migrate",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/class-backup.php",
+     "line": 70
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/class-js-webp.php",
+     "line": 87
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/class-lazy-load.php",
+     "line": 193
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/class-picture-webp.php",
+     "line": 50
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/class-picture-webp.php",
+     "line": 53
+    }
+   ]
+  }
+ }
+}

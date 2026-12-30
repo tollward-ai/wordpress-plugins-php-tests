@@ -1,0 +1,90 @@
+{
+ "plugin": "instagram-feed",
+ "name": "Smash Balloon Social Photo Feed",
+ "version": "6.19.0",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "inc/class-sb-instagram-settings.php",
+     "line": 109,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sb-social-feeds",
+      "own: sbi-setup",
+      "own: sbi-feed-builder",
+      "own: admin.php?page=cff-builder"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "inc/class-sb-instagram-settings.php",
+     "line": 131,
+     "seen_on": [
+      "home",
+      "post",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: sb-social-feeds",
+      "own: sbi-setup",
+      "own: sbi-feed-builder",
+      "own: admin.php?page=cff-builder"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "inc/class-sb-instagram-settings.php",
+     "line": 109
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "inc/class-sb-instagram-settings.php",
+     "line": 131
+    }
+   ]
+  }
+ }
+}

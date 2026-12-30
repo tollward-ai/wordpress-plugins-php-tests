@@ -1,0 +1,94 @@
+{
+ "plugin": "pojo-accessibility",
+ "name": "Ally",
+ "version": "4.1.5",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 389,
+     "seen_on": [
+      "activation",
+      "dashboard"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 393,
+     "seen_on": [
+      "activation",
+      "dashboard"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 397,
+     "seen_on": [
+      "activation",
+      "dashboard"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 400,
+     "seen_on": [
+      "activation",
+      "dashboard"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 389
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 393
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 397
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "classes/database/entry.php",
+     "line": 400
+    }
+   ]
+  }
+ }
+}

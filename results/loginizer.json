@@ -1,0 +1,259 @@
+{
+ "plugin": "loginizer",
+ "name": "Loginizer",
+ "version": "2.1.5",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setHttpClient(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 246
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setStorage(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 266
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setLogger(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setHttpClient(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 125
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setStorage(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 137
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setLogger(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 149
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 63
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 63
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 63
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 96
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 97
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setHttpClient(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 246
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setStorage(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 266
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setLogger(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setHttpClient(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 125
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setStorage(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 137
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setLogger(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 149
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 65
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "lib/hybridauth/Thirdparty/OpenID/LightOpenID.php",
+     "line": 553
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 96
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 97
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setHttpClient(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 246
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setStorage(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 266
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AbstractAdapter::setLogger(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AbstractAdapter.php",
+     "line": 282
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setHttpClient(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 125
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setStorage(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 137
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Adapter\\AdapterInterface::setLogger(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Adapter/AdapterInterface.php",
+     "line": 149
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $httpClient as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 65
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $storage as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Hybridauth\\Hybridauth::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/hybridauth/Hybridauth.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "lib/hybridauth/Thirdparty/OpenID/LightOpenID.php",
+     "line": 553
+    }
+   ]
+  }
+ }
+}

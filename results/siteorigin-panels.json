@@ -1,0 +1,72 @@
+{
+ "plugin": "siteorigin-panels",
+ "name": "Page Builder by SiteOrigin",
+ "version": "2.39.0",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "explode(): Passing null to parameter #2 ($string) of type string is deprecated",
+     "file": "inc/installer/inc/admin.php",
+     "line": 291,
+     "seen_on": [
+      "own: admin.php?page=siteorigin-installer"
+     ]
+    }
+   ],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "explode(): Passing null to parameter #2 ($string) of type string is deprecated",
+     "file": "inc/installer/inc/admin.php",
+     "line": 291,
+     "seen_on": [
+      "own: admin.php?page=siteorigin-installer"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "widgets/lib/lessc.inc.php",
+     "line": 709
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "explode(): Passing null to parameter #2 ($string) of type string is deprecated",
+     "file": "inc/installer/inc/admin.php",
+     "line": 291,
+     "seen_on": [
+      "own: admin.php?page=siteorigin-installer"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Case statements followed by a semicolon (;) are deprecated, use a colon (:) instead",
+     "file": "widgets/lib/lessc.inc.php",
+     "line": 709
+    }
+   ]
+  }
+ }
+}

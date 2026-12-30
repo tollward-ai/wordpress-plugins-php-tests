@@ -1,0 +1,403 @@
+{
+ "plugin": "wp-optimize",
+ "name": "WP-Optimize",
+ "version": "4.7.2",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\FilterHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/FilterHandler.php",
+     "line": 164
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\FingersCrossedHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/FingersCrossedHandler.php",
+     "line": 213
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\SamplingHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/SamplingHandler.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\Slack\\SlackRecord::__construct(): Implicitly marking parameter $formatter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/Slack/SlackRecord.php",
+     "line": 95
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $parseMode as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 84
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $disableNotification as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 84
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $disableWebPagePreview as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 84
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::setParseMode(): Implicitly marking parameter $parseMode as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 106
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::disableWebPagePreview(): Implicitly marking parameter $disableWebPagePreview as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 117
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::disableNotification(): Implicitly marking parameter $disableNotification as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 124
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Processor\\WebProcessor::__construct(): Implicitly marking parameter $extraFields as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Processor/WebProcessor.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify.php",
+     "line": 88
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Cache_File::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Cache/File.php",
+     "line": 32
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Controller_Base::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Controller/Base.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_HTML_Helper::app(): Implicitly marking parameter $app as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/HTML/Helper.php",
+     "line": 166
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/mrclay/minify/lib/Minify/ScssCssSource.php",
+     "line": 160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Source_Factory::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Source/Factory.php",
+     "line": 47
+    },
+    {
+     "kind": "Deprecated",
+     "text": "MrClay\\Cli::addArgument(): Implicitly marking parameter $arg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/MrClay/Cli.php",
+     "line": 111
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\FilterHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/FilterHandler.php",
+     "line": 164
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\FingersCrossedHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/FingersCrossedHandler.php",
+     "line": 213
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\SamplingHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/SamplingHandler.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\Slack\\SlackRecord::__construct(): Implicitly marking parameter $formatter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/Slack/SlackRecord.php",
+     "line": 103
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $parseMode as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $disableWebPagePreview as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 90
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $disableNotification as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 91
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::setParseMode(): Implicitly marking parameter $parseMode as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 106
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::disableWebPagePreview(): Implicitly marking parameter $disableWebPagePreview as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 117
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::disableNotification(): Implicitly marking parameter $disableNotification as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 124
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Processor/GitProcessor.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Processor/MercurialProcessor.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Processor\\WebProcessor::__construct(): Implicitly marking parameter $extraFields as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Processor/WebProcessor.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify.php",
+     "line": 88
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Cache_File::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Cache/File.php",
+     "line": 32
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Controller_Base::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Controller/Base.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_HTML_Helper::app(): Implicitly marking parameter $app as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/HTML/Helper.php",
+     "line": 166
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/mrclay/minify/lib/Minify/ScssCssSource.php",
+     "line": 160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Source_Factory::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Source/Factory.php",
+     "line": 47
+    },
+    {
+     "kind": "Deprecated",
+     "text": "MrClay\\Cli::addArgument(): Implicitly marking parameter $arg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/MrClay/Cli.php",
+     "line": 111
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "vendor/simplehtmldom/simplehtmldom/HtmlWeb.php",
+     "line": 114
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "vendor/team-updraft/lib-central/central/modules/core.php",
+     "line": 62
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 23,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\FilterHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/FilterHandler.php",
+     "line": 164
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\FingersCrossedHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/FingersCrossedHandler.php",
+     "line": 213
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\SamplingHandler::getHandler(): Implicitly marking parameter $record as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/SamplingHandler.php",
+     "line": 93
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\Slack\\SlackRecord::__construct(): Implicitly marking parameter $formatter as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/Slack/SlackRecord.php",
+     "line": 103
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $parseMode as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 89
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $disableWebPagePreview as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 90
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::__construct(): Implicitly marking parameter $disableNotification as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 91
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::setParseMode(): Implicitly marking parameter $parseMode as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 106
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::disableWebPagePreview(): Implicitly marking parameter $disableWebPagePreview as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 117
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Handler\\TelegramBotHandler::disableNotification(): Implicitly marking parameter $disableNotification as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php",
+     "line": 124
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Processor/GitProcessor.php",
+     "line": 67
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The backtick (`) operator is deprecated, use shell_exec() instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Processor/MercurialProcessor.php",
+     "line": 66
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Monolog\\Processor\\WebProcessor::__construct(): Implicitly marking parameter $extraFields as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/monolog/monolog/src/Monolog/Processor/WebProcessor.php",
+     "line": 45
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify.php",
+     "line": 88
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Cache_File::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Cache/File.php",
+     "line": 32
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Controller_Base::__construct(): Implicitly marking parameter $logger as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Controller/Base.php",
+     "line": 41
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_HTML_Helper::app(): Implicitly marking parameter $app as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/HTML/Helper.php",
+     "line": 166
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Using ${var} in strings is deprecated, use {$var} instead",
+     "file": "vendor/mrclay/minify/lib/Minify/ScssCssSource.php",
+     "line": 160
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Minify_Source_Factory::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/Minify/Source/Factory.php",
+     "line": 47
+    },
+    {
+     "kind": "Deprecated",
+     "text": "MrClay\\Cli::addArgument(): Implicitly marking parameter $arg as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/mrclay/minify/lib/MrClay/Cli.php",
+     "line": 111
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "vendor/simplehtmldom/simplehtmldom/HtmlWeb.php",
+     "line": 114
+    },
+    {
+     "kind": "Deprecated",
+     "text": "The predefined locally scoped $http_response_header variable is deprecated, call http_get_last_response_headers() instead",
+     "file": "vendor/team-updraft/lib-central/central/modules/core.php",
+     "line": 62
+    }
+   ]
+  }
+ }
+}

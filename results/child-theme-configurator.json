@@ -1,0 +1,124 @@
+{
+ "plugin": "child-theme-configurator",
+ "name": "Child Theme Configurator",
+ "version": "2.6.7",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "PackingFailedException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 377,
+     "seen_on": [
+      "own: chld_thm_cfg_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "InsufficientDataException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 394,
+     "seen_on": [
+      "own: chld_thm_cfg_menu"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "PackingFailedException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 377
+    },
+    {
+     "kind": "Deprecated",
+     "text": "InsufficientDataException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 394
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "PackingFailedException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 377,
+     "seen_on": [
+      "own: chld_thm_cfg_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "InsufficientDataException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 394,
+     "seen_on": [
+      "own: chld_thm_cfg_menu"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "PackingFailedException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 377
+    },
+    {
+     "kind": "Deprecated",
+     "text": "InsufficientDataException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 394
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 15,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "PackingFailedException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 377,
+     "seen_on": [
+      "own: chld_thm_cfg_menu"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "InsufficientDataException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 394,
+     "seen_on": [
+      "own: chld_thm_cfg_menu"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "PackingFailedException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 377
+    },
+    {
+     "kind": "Deprecated",
+     "text": "InsufficientDataException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "includes/classes/Packer.php",
+     "line": 394
+    }
+   ]
+  }
+ }
+}

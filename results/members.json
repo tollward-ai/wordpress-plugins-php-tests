@@ -1,0 +1,28 @@
+{
+ "plugin": "members",
+ "name": "Members",
+ "version": "3.3.8",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": []
+  }
+ }
+}

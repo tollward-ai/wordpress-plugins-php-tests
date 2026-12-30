@@ -1,0 +1,102 @@
+{
+ "plugin": "easy-table-of-contents",
+ "name": "Easy Table of Contents",
+ "version": "2.0.92",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter.php",
+     "line": 2922
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter.php",
+     "line": 2926
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter.php",
+     "line": 2927
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter56.php",
+     "line": 2919
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter56.php",
+     "line": 2923
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter56.php",
+     "line": 2924
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter.php",
+     "line": 2922
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter.php",
+     "line": 2926
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter.php",
+     "line": 2927
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter56.php",
+     "line": 2919
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter56.php",
+     "line": 2923
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Non-canonical cast (double) is deprecated, use the (float) cast instead",
+     "file": "includes/vendor/ultimate-web-scraper/tag_filter56.php",
+     "line": 2924
+    }
+   ]
+  }
+ }
+}

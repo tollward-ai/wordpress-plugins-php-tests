@@ -1,0 +1,589 @@
+{
+ "plugin": "breeze",
+ "name": "Breeze Cache",
+ "version": "2.6.9",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Cloudways\\Breeze\\Mobile_Detect\\Mobile_Detect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/cache/Mobile-Detect-2.8.25/Mobile_Detect.php",
+     "line": 679
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setHttpHeaders(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 839
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setCfHeaders(): Implicitly marking parameter $cfHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 915
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setUserAgent(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 959
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::matchDetectionRulesAgainstUA(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1107
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isMobile(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isMobile(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isTablet(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1181
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isTablet(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1181
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::is(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1207
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::is(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1207
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::match(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1233
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\Cache\\CacheException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php8/vendor/mobiledetect/mobiledetectlib/src/Cache/CacheException.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 829
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setHttpHeaders(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 857
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setCfHeaders(): Implicitly marking parameter $cfHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 945
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setUserAgent(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 995
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::matchDetectionRulesAgainstUA(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1170
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isMobile(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1222
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isMobile(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1222
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isTablet(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1258
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isTablet(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1258
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::is(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1289
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::is(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1289
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::match(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1318
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\Cache\\CacheException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/Cache/CacheException.php",
+     "line": 9
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1027
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Cloudways\\Breeze\\Mobile_Detect\\Mobile_Detect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/cache/Mobile-Detect-2.8.25/Mobile_Detect.php",
+     "line": 680
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setHttpHeaders(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 839
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setCfHeaders(): Implicitly marking parameter $cfHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 915
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setUserAgent(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 959
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::matchDetectionRulesAgainstUA(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1107
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isMobile(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isMobile(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isTablet(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1181
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isTablet(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1181
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::is(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1207
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::is(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1207
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::match(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1233
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\Cache\\CacheException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php8/vendor/mobiledetect/mobiledetectlib/src/Cache/CacheException.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 829
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setHttpHeaders(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 857
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setCfHeaders(): Implicitly marking parameter $cfHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 945
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setUserAgent(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 995
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::matchDetectionRulesAgainstUA(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1170
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isMobile(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1222
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isMobile(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1222
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isTablet(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1258
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isTablet(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1258
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::is(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1289
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::is(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1289
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::match(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1318
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\Cache\\CacheException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/Cache/CacheException.php",
+     "line": 9
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1028
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Cloudways\\Breeze\\Mobile_Detect\\Mobile_Detect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/cache/Mobile-Detect-2.8.25/Mobile_Detect.php",
+     "line": 680
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 816
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setHttpHeaders(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 839
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setCfHeaders(): Implicitly marking parameter $cfHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 915
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::setUserAgent(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 959
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::matchDetectionRulesAgainstUA(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1107
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isMobile(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isMobile(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1152
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isTablet(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1181
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::isTablet(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1181
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::is(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1207
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::is(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1207
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::match(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1233
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\Cache\\CacheException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php8/vendor/mobiledetect/mobiledetectlib/src/Cache/CacheException.php",
+     "line": 8
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Breeze\\Detection\\MobileDetect::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/build/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 829
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $headers as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 832
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setHttpHeaders(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 857
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setCfHeaders(): Implicitly marking parameter $cfHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 945
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::setUserAgent(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 995
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::matchDetectionRulesAgainstUA(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1170
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isMobile(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1222
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isMobile(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1222
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isTablet(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1258
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::isTablet(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1258
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::is(): Implicitly marking parameter $httpHeaders as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1289
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::is(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1289
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::match(): Implicitly marking parameter $userAgent as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php7/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1318
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\Cache\\CacheException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/Cache/CacheException.php",
+     "line": 9
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Detection\\MobileDetect::__construct(): Implicitly marking parameter $cache as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php",
+     "line": 1028
+    }
+   ]
+  }
+ }
+}

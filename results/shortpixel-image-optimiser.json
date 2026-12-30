@@ -1,0 +1,139 @@
+{
+ "plugin": "shortpixel-image-optimiser",
+ "name": "ShortPixel Image Optimizer",
+ "version": "6.6.4",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 17,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/external/wpml.php",
+     "line": 47,
+     "seen_on": [
+      "activation",
+      "home",
+      "post",
+      "login",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "own: wp-short-pixel-custom",
+      "own: wp-shortpixel-settings"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/Model/File/FileModel.php",
+     "line": 77,
+     "seen_on": [
+      "activation",
+      "own: wp-short-pixel-bulk",
+      "own: wp-shortpixel-settings"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "build/shortpixel/shortq/src/Queue/WPQ.php",
+     "line": 175,
+     "seen_on": [
+      "activation",
+      "posts",
+      "new post",
+      "own: wp-short-pixel-custom",
+      "own: wp-shortpixel-settings"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/view/shortpixel-feedback.php",
+     "line": 32,
+     "seen_on": [
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "own: wp-short-pixel-custom",
+      "own: wp-shortpixel-settings"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/Model/File/DirectoryModel.php",
+     "line": 54,
+     "seen_on": [
+      "own: wp-short-pixel-bulk",
+      "own: wp-shortpixel-settings"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "build/shortpixel/replacer2/src/Modules/SmartSlider.php",
+     "line": 115
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "build/shortpixel/shortq/src/Queue/WPQ.php",
+     "line": 175
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/Controller/Front/CDNController.php",
+     "line": 79
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/Model/File/DirectoryModel.php",
+     "line": 54
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/Model/File/FileModel.php",
+     "line": 77
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/external/wpml.php",
+     "line": 47
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "class/view/shortpixel-feedback.php",
+     "line": 32
+    }
+   ]
+  }
+ }
+}

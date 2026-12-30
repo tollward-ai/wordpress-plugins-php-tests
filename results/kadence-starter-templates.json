@@ -1,0 +1,2088 @@
+{
+ "plugin": "kadence-starter-templates",
+ "name": "Kadence Starter Templates",
+ "version": "2.3.6",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 29,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 50,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 154,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 580,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 603,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 645,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 824,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 176,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 203,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 277,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 62,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/ProphecyMonorepo/Container/ContainerAdapter::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 39,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/ProphecyMonorepo/Container/ContainerAdapter::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 74,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 81,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 242,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 28,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Pipeline/Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 57,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 177,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 133,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 405,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 422,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "own: customize.php?return=%2Fwp-admin%2Findex.php",
+      "own: kadence-starter-templates",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 50
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 105
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 317
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 352
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 373
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 486
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 56
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 92
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 81
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 242
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 176
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 203
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 277
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 154
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 580
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 603
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 645
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 824
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\NestedParseError::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/NestedParseError.php",
+     "line": 46
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\ProphecyMonorepo\\Container\\ContainerAdapter::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\ProphecyMonorepo\\Container\\ContainerAdapter::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 177
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 133
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 405
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 422
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 19
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 29,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 50,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 154,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 580,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 606,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 645,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 824,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 176,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 203,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 277,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 62,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/ProphecyMonorepo/Container/ContainerAdapter::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 39,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/ProphecyMonorepo/Container/ContainerAdapter::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 74,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 81,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 242,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 28,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Pipeline/Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 57,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 177,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 133,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 405,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 422,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 50
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 105
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 317
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 352
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 373
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 486
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 59
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 92
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 81
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 242
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 176
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 203
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 277
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 154
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 580
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 606
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 645
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 824
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\NestedParseError::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/NestedParseError.php",
+     "line": 46
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\ProphecyMonorepo\\Container\\ContainerAdapter::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\ProphecyMonorepo\\Container\\ContainerAdapter::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 177
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 133
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 405
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 422
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 19
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 17,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 29,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 50,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 154,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 580,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 606,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 645,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 824,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 176,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 203,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 277,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 62,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/ProphecyMonorepo/Container/ContainerAdapter::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 39,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/ProphecyMonorepo/Container/ContainerAdapter::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 74,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 81,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 242,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/lucatume/DI52/Builders/ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 28,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Pipeline/Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 57,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 177,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 133,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 405,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP/KadenceStarterTemplates/StellarWP/Uplink/Resources/Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 422,
+     "seen_on": [
+      "home",
+      "post",
+      "login",
+      "dashboard",
+      "plugins",
+      "posts",
+      "new post",
+      "settings",
+      "users",
+      "widgets or menus",
+      "cron",
+      "own: kadence-starter",
+      "deactivation"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 29
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "inc/resources/Container.php",
+     "line": 50
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 105
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 317
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 352
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 373
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\App::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/App.php",
+     "line": 486
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\CallableBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 59
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\CallableBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/CallableBuilder.php",
+     "line": 92
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ClassBuilder::__construct(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 81
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ClassBuilder::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ClassBuilder.php",
+     "line": 242
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Factory::getBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Factory.php",
+     "line": 62
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\ReinitializableBuilderInterface::reinit(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/ReinitializableBuilderInterface.php",
+     "line": 28
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::resolveWithArgs(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 176
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::resolve(): Implicitly marking parameter $buildLine as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 203
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Builders\\Resolver::cloneBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Builders/Resolver.php",
+     "line": 277
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 154
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 532
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::singletonDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 580
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::getDecoratorBuilder(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 606
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::bindDecorators(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 645
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\Container::instance(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/Container.php",
+     "line": 824
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\lucatume\\DI52\\NestedParseError::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/lucatume/di52/src/NestedParseError.php",
+     "line": 46
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\ProphecyMonorepo\\Container\\ContainerAdapter::bind(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 39
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\ProphecyMonorepo\\Container\\ContainerAdapter::singleton(): Implicitly marking parameter $afterBuildMethods as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/prophecy-container/ContainerAdapter.php",
+     "line": 74
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Pipeline\\Pipeline::__construct(): Implicitly marking parameter $container as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Pipeline/Pipeline.php",
+     "line": 57
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Plugin::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Plugin.php",
+     "line": 177
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::__construct(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 133
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 405
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Resource::register_resource(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Resource.php",
+     "line": 422
+    },
+    {
+     "kind": "Deprecated",
+     "text": "KadenceWP\\KadenceStarterTemplates\\StellarWP\\Uplink\\Resources\\Service::register(): Implicitly marking parameter $license_class as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "vendor/vendor-prefixed/stellarwp/uplink/src/Uplink/Resources/Service.php",
+     "line": 19
+    }
+   ]
+  }
+ }
+}

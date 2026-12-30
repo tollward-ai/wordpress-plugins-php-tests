@@ -1,0 +1,57 @@
+{
+ "plugin": "enable-media-replace",
+ "name": "Enable Media Replace",
+ "version": "5.0.1",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 16,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 16,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "build/shortpixel/shortq/src/Queue/WPQ.php",
+     "line": 175,
+     "seen_on": [
+      "own: emr-bulk"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "build/shortpixel/filesystem/src/Model/File/FileModel.php",
+     "line": 265
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "build/shortpixel/replacer2/src/Modules/SmartSlider.php",
+     "line": 115
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "build/shortpixel/shortq/src/Queue/WPQ.php",
+     "line": 175
+    }
+   ]
+  }
+ }
+}

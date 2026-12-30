@@ -1,0 +1,92 @@
+{
+ "plugin": "broken-link-checker-seo",
+ "name": "Broken Link Checker by AIOSEO",
+ "version": "1.3.1",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 19,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 19,
+   "messages": [],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 19,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "app/Models/Model.php",
+     "line": 112,
+     "seen_on": [
+      "home",
+      "dashboard",
+      "own: broken-link-checker"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "app/Models/Model.php",
+     "line": 115,
+     "seen_on": [
+      "home",
+      "dashboard",
+      "own: broken-link-checker"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "app/Models/Model.php",
+     "line": 118,
+     "seen_on": [
+      "home",
+      "dashboard",
+      "own: broken-link-checker"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Function is_integer() is deprecated since 8.6, use is_int() instead",
+     "file": "app/Core/Database.php",
+     "line": 920,
+     "seen_on": [
+      "dashboard",
+      "own: broken-link-checker",
+      "own: broken-link-checker-setup-wizard"
+     ]
+    }
+   ],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "app/Models/Model.php",
+     "line": 112
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "app/Models/Model.php",
+     "line": 115
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Returning a value from a constructor is deprecated",
+     "file": "app/Models/Model.php",
+     "line": 118
+    }
+   ]
+  }
+ }
+}

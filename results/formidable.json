@@ -1,0 +1,92 @@
+{
+ "plugin": "formidable",
+ "name": "Formidable Forms",
+ "version": "7.3",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 26,
+   "messages": [],
+   "in_code": []
+  },
+  "8.5.14": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Using null as the key parameter for array_key_exists() is deprecated, use an empty string instead",
+     "file": "classes/models/FrmSettings.php",
+     "line": 552,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard"
+     ]
+    }
+   ],
+   "in_code": []
+  },
+  "8.6.1": {
+   "result": "dep",
+   "pages": 26,
+   "messages": [
+    {
+     "kind": "Deprecated",
+     "text": "Using null as the key parameter for array_key_exists() is deprecated, use an empty string instead",
+     "file": "classes/models/FrmSettings.php",
+     "line": 552,
+     "seen_on": [
+      "home",
+      "post",
+      "search",
+      "feed",
+      "rest api",
+      "login",
+      "dashboard"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Function mb_split() is deprecated since 8.6, because the underlying library is no longer maintained",
+     "file": "classes/helpers/FrmAppHelper.php",
+     "line": 3411,
+     "seen_on": [
+      "dashboard",
+      "new post",
+      "own: formidable",
+      "own: formidable-styles2",
+      "own: formidable-styles",
+      "own: formidable-form-templates"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Function spl_object_hash() is deprecated since 8.6, consider using spl_object_id() instead",
+     "file": "classes/models/FrmField.php",
+     "line": 1604,
+     "seen_on": [
+      "own: formidable-styles2"
+     ]
+    },
+    {
+     "kind": "Deprecated",
+     "text": "Function spl_object_hash() is deprecated since 8.6, consider using spl_object_id() instead",
+     "file": "classes/models/FrmField.php",
+     "line": 1614,
+     "seen_on": [
+      "own: formidable-styles2"
+     ]
+    }
+   ],
+   "in_code": []
+  }
+ }
+}

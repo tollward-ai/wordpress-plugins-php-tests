@@ -1,0 +1,49 @@
+{
+ "plugin": "blocksy-companion",
+ "name": "Blocksy Companion",
+ "version": "2.1.67",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Blocksy\\wxr_authors_list(): Implicitly marking parameter $post_ids as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "framework/features/demo-install/export/content-export.php",
+     "line": 349
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Blocksy\\wxr_authors_list(): Implicitly marking parameter $post_ids as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "framework/features/demo-install/export/content-export.php",
+     "line": 349
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 15,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "Blocksy\\wxr_authors_list(): Implicitly marking parameter $post_ids as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "framework/features/demo-install/export/content-export.php",
+     "line": 349
+    }
+   ]
+  }
+ }
+}

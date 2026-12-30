@@ -1,0 +1,67 @@
+{
+ "plugin": "burst-statistics",
+ "name": "Burst Statistics",
+ "version": "3.7.8",
+ "tested": "2026-12-30",
+ "second_run": false,
+ "wordpress": "7.2",
+ "php": {
+  "8.4.29": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "GeoIp2\\Exception\\HttpException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/vendor/geoip2/geoip2/src/Exception/HttpException.php",
+     "line": 19
+    },
+    {
+     "kind": "Deprecated",
+     "text": "GeoIp2\\Exception\\InvalidRequestException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/vendor/geoip2/geoip2/src/Exception/InvalidRequestException.php",
+     "line": 20
+    }
+   ]
+  },
+  "8.5.14": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "GeoIp2\\Exception\\HttpException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/vendor/geoip2/geoip2/src/Exception/HttpException.php",
+     "line": 23
+    },
+    {
+     "kind": "Deprecated",
+     "text": "GeoIp2\\Exception\\InvalidRequestException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/vendor/geoip2/geoip2/src/Exception/InvalidRequestException.php",
+     "line": 25
+    }
+   ]
+  },
+  "8.6.1": {
+   "result": "clean",
+   "pages": 21,
+   "messages": [],
+   "in_code": [
+    {
+     "kind": "Deprecated",
+     "text": "GeoIp2\\Exception\\HttpException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/vendor/geoip2/geoip2/src/Exception/HttpException.php",
+     "line": 23
+    },
+    {
+     "kind": "Deprecated",
+     "text": "GeoIp2\\Exception\\InvalidRequestException::__construct(): Implicitly marking parameter $previous as nullable is deprecated, the explicit nullable type must be used instead",
+     "file": "lib/vendor/geoip2/geoip2/src/Exception/InvalidRequestException.php",
+     "line": 25
+    }
+   ]
+  }
+ }
+}
